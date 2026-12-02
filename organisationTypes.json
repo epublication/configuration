@@ -12,10 +12,10 @@
     {
       "key": "municipalAdministration",
       "label": {
-        "de": "Gemeinde-/Stadtverwaltung",
-        "fr": "Administration de la commune/municipale",
-        "it": "Amministrazione del comune/cittadina",
-        "en": "Commune/City Administration"
+        "de": "Kommunale Verwaltung (allgemein)",
+        "fr": "Administration communale (en général)",
+        "it": "Amministrazione comunale (in generale)",
+        "en": "Municipal administration (general)"
       }
     },
     {
@@ -57,19 +57,28 @@
     {
       "key": "municipalchancellery",
       "label": {
-        "de": "Gemeinde-/Stadtkanzlei",
-        "fr": "Secrétariat de la commune",
-        "it": "Segreteria del comune/cittadina",
-        "en": "Municipality/Town Council Office"
+        "de": "Kommunale Verwaltung (inkl. Rechtsetzung)",
+        "fr": "Administration communale (avec législation)",
+        "it": "Amministrazione comunale (compresa la legislazione)",
+        "en": "Municipal administration (including lawmaking)"
       }
     },
     {
       "key": "cantonalAdministration",
       "label": {
-        "de": "Weitere kantonale Verwaltung",
-        "fr": "Autres administrations cantonales",
-        "it": "Altre amministrazioni cantonali",
-        "en": "Other cantonal administrative bodies"
+        "de": "Kantonale Verwaltung (allgemein)",
+        "fr": "Administration cantonale (en général)",
+        "it": "Amministrazione cantonale (in generale)",
+        "en": "Cantonal administration (general)"
+      }
+    },
+    {
+      "key": "cantonalLawAdministration",
+      "label": {
+        "de": "Kantonale Verwaltung (inkl. Rechtsetzung)",
+        "fr": "Administration cantonale (avec législation)",
+        "it": "Amministrazione cantonale (compresa la legislazione)",
+        "en": "Cantonal administration (including lawmaking)"
       }
     },
     {

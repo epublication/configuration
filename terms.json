@@ -183,7 +183,7 @@
     {
       "key": "linkedAttachment",
       "valueType": "attachmentLinked",
-      "description": "Supplementary files, images, or maps uploaded to support and document the primary structured text of the notice."
+      "description": "Additional document (image or PDF) providing further information relating to the announcement."
     },
     {
       "key": "url",
@@ -233,7 +233,12 @@
     {
       "key": "embeddedAttachment",
       "valueType": "attachmentEmbedded",
-      "description": "A mandatory attached document (typically PDF) that contains the main body or official legal text of the publication itself."
+      "description": "A PDF containing the text of the announcement. This annex is part of the PDF with legal validity and the complete issue."
+    },
+    {
+      "key": "hiddenKeywords",
+      "valueType": "stringMultiLang",
+      "description": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches."
     }
   ]
 }

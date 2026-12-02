@@ -184,6 +184,7 @@
           "defaultValue": "archivingFalse"
         }
       ],
+      "mandatoryTopics": [],
       "allowedTopics": [
         "employment",
         "social",
@@ -215,8 +216,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true,
-      "mandatoryTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "102",
@@ -474,6 +474,7 @@
           "defaultValue": "archivingFalse"
         }
       ],
+      "mandatoryTopics": [],
       "allowedTopics": [
         "government",
         "social",
@@ -508,8 +509,456 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true,
-      "mandatoryTopics": []
+      "setDefaultAffectedRegion": true
+    },
+    {
+      "announcementTypeId": "200",
+      "name": {
+        "de": "Kommunale Rechtsammlung",
+        "fr": "Recueil de textes législatifs communaux",
+        "it": "Raccolta di atti normativi comunali",
+        "en": "Municipal Code"
+      },
+      "description": {
+        "de": "Mit diesem Meldungstyp werden die rechtskräftigen, konsolidierten und aktuell gültigen Erlasse der systematischen Gesetzessammlung publiziert. Im Gegensatz zum chronologischen Amtsblatt-Meldungstyp 'Rechtsetzung' (welcher Gesetzgebungsprozesse, Revisionen und Rechtsmittelfristen abbildet) dient dieses Gefäss der dauerhaften, geordneten Bereitstellung des geltenden Rechts (einschliesslich Ordnungsnummer, Sachgebiet und Inkraftsetzungsdatum).“",
+        "fr": "Ce type de publication permet de diffuser les actes législatifs exécutoires, consolidés et actuellement en vigueur du recueil systématique des lois. Contrairement au type de publication chronologique de la Feuille officielle \"Législation\" (qui retrace les processus législatifs, les révisions et les délais de recours), ce support sert à la mise à disposition durable et structurée du droit applicable (y compris le numéro d'ordre, le domaine et la date d'entrée en vigueur).",
+        "it": "Con questo tipo di pubblicazione vengono diffusi gli atti normativi esecutivi, consolidati e attualmente in vigore della raccolta sistematica delle leggi. A differenza del tipo di pubblicazione cronologico del Foglio ufficiale \"Legislazione\" (che riproduce i processi legislativi, le revisioni e i termini di ricorso), questo contenitore serve alla messa a disposizione duratura e ordinata del diritto vigente (inclusi il numero d'ordine, il settore e la data di entrata in vigore).",
+        "en": "This publication type is used to publish legally binding, consolidated, and currently valid enactments from the systematic compilation of laws. In contrast to the chronological Official Gazette publication type \"Legislation\" (which maps legislative processes, revisions, and appeal deadlines), this category serves the permanent, structured provision of applicable law (including systematic number, subject area, and date of entry into force)."
+      },
+      "legalBasis": {
+        "de": "Gemäss Angaben im Meldungsinhalt",
+        "fr": "Selon les informations figurant dans le contenu de l'annonce",
+        "it": "In base alle informazioni contenute all'annuncio",
+        "en": "According to the announcement content"
+      },
+      "authorisedOrganisationTypes": [
+        "municipalchancellery"
+      ],
+      "businessCases": [
+        {
+          "key": "enactment",
+          "label": {
+            "de": "Erlass",
+            "fr": "Décret",
+            "it": "Decreto",
+            "en": "Enactment"
+          },
+          "description": {
+            "de": "Bezeichnet einen rechtsverbindlichen, konsolidierten Rechtsakt (wie beispielsweise eine Verordnung, eine Regelung oder eine Richtlinie), der derzeit im systematischen Gesetzessammlung in Kraft ist.",
+            "fr": "Désigne un acte législatif consolidé et juridiquement contraignant (tel qu'une ordonnance, un règlement ou une directive) actuellement en vigueur et figurant dans le recueil systématique des lois.",
+            "it": "Indica un atto legislativo consolidato e giuridicamente vincolante (come un’ordinanza, un regolamento o una direttiva) attualmente in vigore nell’ambito della raccolta sistematica delle leggi.",
+            "en": "Represents a legally binding, consolidated legislative act (such as an ordinance, regulation, or directive) currently in force within the systematic compilation of laws."
+          },
+          "hasLegalBlock": false,
+          "setContactDefault": false
+        }
+      ],
+      "elements": [
+        {
+          "key": "sequenceNumber",
+          "label": {
+            "de": "Ordnungsnummer",
+            "fr": "Numéro d'ordre",
+            "it": "Numero d'ordine",
+            "en": "Serial number"
+          },
+          "mandatory": false,
+          "multiple": false,
+          "isPartOfTitle": true,
+          "hiddenOnView": false,
+          "hideLabel": false,
+          "description": {
+            "de": "Eine Nummer zur Kategorisierung oder Ordnung von Bekanntmachungen innerhalb eines Meldungstyps, die auch für die Sortierung im Amtsblatt verwendet werden kann.",
+            "fr": "Un numéro permettant de catégoriser ou d'organiser les annonces au sein d'un type d'annonce et pouvant également servir à leur tri dans la feuille officielle.",
+            "it": "Un numero utilizzato per classificare o ordinare gli annunci all'interno di un tipo di pubblicazione e che può essere usato anche per l'ordinamento nel foglio ufficiale.",
+            "en": "A number used to categorise or organise announcements within a particular announcement type, which can be used to sort them in the gazette."
+          }
+        },
+        {
+          "key": "primaryEntityItem",
+          "label": {
+            "de": "Information zur Bekanntmachung",
+            "fr": "Informations relatives à la publication",
+            "it": "Informazioni relative al bando",
+            "en": "Information on the notice"
+          },
+          "mandatory": true,
+          "multiple": false,
+          "isPartOfTitle": true,
+          "hiddenOnView": false,
+          "hideLabel": true,
+          "description": {
+            "de": "Die individuelle deutsche Beschreibung dieses Elements folgt.",
+            "fr": "La description en français de cet élément suit.",
+            "it": "Di seguito è riportata la descrizione specifica in italiano di questo elemento.",
+            "en": "The individual description of this element in English follows."
+          },
+          "valueTypeConfig": {
+            "enableAddress": false
+          }
+        },
+        {
+          "key": "enforcementDate",
+          "label": {
+            "de": "Inkraftsetzungsdatum",
+            "fr": "Date d'entrée en vigueur",
+            "it": "Data di entrata in vigore",
+            "en": "Date of entry into force"
+          },
+          "mandatory": false,
+          "multiple": false,
+          "isPartOfTitle": false,
+          "hiddenOnView": false,
+          "hideLabel": false,
+          "description": {
+            "de": "Das Datum, an dem ein Erlass oder eine Anordnung in Kraft tritt.",
+            "fr": "La date à laquelle un acte législatif ou une décision entre en vigueur.",
+            "it": "La data in cui un atto normativo o un provvedimento entra in vigore.",
+            "en": "The date on which a decree or order comes into force."
+          }
+        },
+        {
+          "key": "businessCaseType",
+          "label": {
+            "de": "Erlassform",
+            "fr": "Forme de l'acte législatif",
+            "it": "Tipo di atto normativo",
+            "en": "Form of enactment"
+          },
+          "mandatory": true,
+          "multiple": false,
+          "isPartOfTitle": false,
+          "hiddenOnView": false,
+          "hideLabel": false,
+          "description": {
+            "de": "Gibt die Form des Erlasses an.",
+            "fr": "Indique la forme de l'acte législatif.",
+            "it": "Indica la forma dell'atto normativo.",
+            "en": "Specifies the form of the enactment."
+          },
+          "valueTypeConfig": {
+            "values": [
+              {
+                "key": "municipalCharter",
+                "label": {
+                  "de": "Gemeindeordnung",
+                  "fr": "Charte communale",
+                  "it": "Regolamento organico comunale",
+                  "en": "Municipal Charter"
+                }
+              },
+              {
+                "key": "regulation",
+                "label": {
+                  "de": "Reglement",
+                  "fr": "Règlement",
+                  "it": "Regolamento",
+                  "en": "Rules"
+                }
+              },
+              {
+                "key": "ordinance",
+                "label": {
+                  "de": "Verordnung ",
+                  "fr": "Règlement",
+                  "it": "Regolamento",
+                  "en": "Regulation"
+                }
+              },
+              {
+                "key": "directive",
+                "label": {
+                  "de": "Richtlinie / Weisung",
+                  "fr": "Directive / Instruction",
+                  "it": "Direttiva / Istruzione",
+                  "en": "Directive / Instruction"
+                }
+              },
+              {
+                "key": "other",
+                "label": {
+                  "de": "Andere Erlassform",
+                  "fr": "Autre forme de décret",
+                  "it": "Altra forma di atto normativo",
+                  "en": "Other Form of Decree"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "key": "politicalLevelType",
+          "label": {
+            "de": "Politische Ebene",
+            "fr": "Niveau politique",
+            "it": "Livello politico",
+            "en": "Political level"
+          },
+          "mandatory": true,
+          "multiple": false,
+          "isPartOfTitle": false,
+          "hiddenOnView": false,
+          "hideLabel": false,
+          "description": {
+            "de": "Die individuelle deutsche Beschreibung dieses Elements folgt.",
+            "fr": "La description en français de cet élément suit.",
+            "it": "Di seguito è riportata la descrizione specifica in italiano di questo elemento.",
+            "en": "The individual description of this element in English follows."
+          },
+          "valueTypeConfig": {
+            "values": [
+              {
+                "key": "municipal",
+                "label": {
+                  "de": "Kommunal",
+                  "fr": "Communal",
+                  "it": "Comunale",
+                  "en": "Municipal"
+                }
+              },
+              {
+                "key": "church",
+                "label": {
+                  "de": "Kirchlich",
+                  "fr": "Ecclésiastique",
+                  "it": "Ecclesiale",
+                  "en": "Ecclesiastical"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "key": "lawCategory",
+          "label": {
+            "de": "Kategorie des Landesrechts",
+            "fr": "Catégorie du droit interne",
+            "it": "Categoria del diritto interno",
+            "en": "Category of Internal Law"
+          },
+          "mandatory": false,
+          "multiple": false,
+          "isPartOfTitle": false,
+          "hiddenOnView": false,
+          "hideLabel": false,
+          "description": {
+            "de": "Dient der Aufteilung in die neun Kategorien des Schweizer Landesrechts.",
+            "fr": "Sert à la classification selon les neuf catégories du droit interne suisse.",
+            "it": "Serve a suddividere il diritto interno svizzero nelle nove categorie.",
+            "en": "This serves to categorise the subject into the nine categories of Swiss internal law."
+          },
+          "valueTypeConfig": {
+            "values": [
+              {
+                "key": "lawCategory01",
+                "label": {
+                  "de": "1 Staat - Volk - Behörden",
+                  "fr": "1 État - Peuple - Autorités",
+                  "it": "1 Stato - Popolo - Autorità",
+                  "en": "1 State - People - Authorities"
+                }
+              },
+              {
+                "key": "lawCategory02",
+                "label": {
+                  "de": "2 Privatrecht - Zivilrechtspflege - Vollstreckung",
+                  "fr": "2 Droit privé - Procédure civile - Exécution",
+                  "it": "2 Diritto privato - Procedura civile - Esecuzione",
+                  "en": "2 Private law - Administration of civil justice - Enforcement"
+                }
+              },
+              {
+                "key": "lawCategory03",
+                "label": {
+                  "de": "3 Strafrecht - Strafrechtspflege - Strafvollzug",
+                  "fr": "3 Droit pénal - Procédure pénale - Exécution",
+                  "it": "3 Diritto penale - Procedura penale - Esecuzione",
+                  "en": "3 Criminal law - Administration of criminal justice - Execution of sentences"
+                }
+              },
+              {
+                "key": "lawCategory04",
+                "label": {
+                  "de": "4 Schule - Wissenschaft - Kultur",
+                  "fr": "4 École - Science - Culture",
+                  "it": "4 Scuola - Scienza - Cultura",
+                  "en": "4 Education - Science - Culture"
+                }
+              },
+              {
+                "key": "lawCategory05",
+                "label": {
+                  "de": "5 Landesverteidigung",
+                  "fr": "5 Défense nationale",
+                  "it": "5 Difesa nazionale in generale",
+                  "en": "5 National defence"
+                }
+              },
+              {
+                "key": "lawCategory06",
+                "label": {
+                  "de": "6 Finanzen",
+                  "fr": "6 Finances",
+                  "it": "6 Finanze",
+                  "en": "6 Finance"
+                }
+              },
+              {
+                "key": "lawCategory07",
+                "label": {
+                  "de": "7 Öffentliche Werke - Energie - Verkehr",
+                  "fr": "7 Travaux publics - Énergie - Transports et communications",
+                  "it": "7 Lavori pubblici - Energia - Trasporti e comunicazioni",
+                  "en": "7 Public works - Energy - Transport"
+                }
+              },
+              {
+                "key": "lawCategory08",
+                "label": {
+                  "de": "8 Gesundheit - Arbeit - Soziale Sicherheit",
+                  "fr": "8 Santé - Travail - Sécurité sociale",
+                  "it": "8 Sanità - Lavoro - Sicurezza sociale",
+                  "en": "8 Health - Employment - Social security"
+                }
+              },
+              {
+                "key": "lawCategory09",
+                "label": {
+                  "de": "9 Wirtschaft - Technische Zusammenarbeit",
+                  "fr": "9 Économie - Coopération technique",
+                  "it": "9 Economia - Cooperazione tecnica",
+                  "en": "9 Economy - Technical cooperation"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "key": "linkedAttachment",
+          "label": {
+            "de": "Anhang zur Meldung",
+            "fr": "Annexe à l’annonce",
+            "it": "Allegato alla notifica",
+            "en": "Appendix to the announcement"
+          },
+          "mandatory": false,
+          "multiple": true,
+          "isPartOfTitle": false,
+          "hiddenOnView": false,
+          "hideLabel": false,
+          "description": {
+            "de": "Zusätzliches Dokument (Bild oder PDF), das als zusätzliche Information zur Meldung über einen Link bezogen werden kann.",
+            "fr": "Document supplémentaire (image ou PDF) pouvant être obtenu via un lien afin d'obtenir des informations complémentaires pour l'annonce.",
+            "it": "Documento aggiuntivo (immagine o PDF) che può essere ottenuto tramite un link come informazione supplementare all'annuncio.",
+            "en": "Additional document (image or PDF) that can be obtained via a link to provide supplementary information for the announcement."
+          }
+        },
+        {
+          "key": "embeddedAttachment",
+          "label": {
+            "de": "Meldung als Anhang",
+            "fr": "Annonce en pièce jointe",
+            "it": "Annuncio in allegato",
+            "en": "Announcement as an attachment"
+          },
+          "mandatory": false,
+          "multiple": true,
+          "isPartOfTitle": false,
+          "hiddenOnView": false,
+          "hideLabel": false,
+          "description": {
+            "de": "Ein PDF mit dem Inhalt der Meldung. Dieser Anhang wird Teil des rechtsgültig gesiegelten PDF und der Gesamtausgabe.",
+            "fr": "Un fichier PDF contenant le contenu de l'annonce. Cette annexe fait partie intégrante du fichier PDF revêtu de la validité juridique et de l'édition complète.",
+            "it": "Un file PDF contenente il testo dell'annuncio. Questo allegato diventa parte integrante del PDF con validità legale e dell'edizione completa.",
+            "en": "A PDF containing the text of the announcement. This annex is part of the PDF with legal validity and the complete issue."
+          }
+        },
+        {
+          "key": "archivingType",
+          "label": {
+            "de": "Einschätzung zur Archivierung",
+            "fr": "Évaluation relative à l'archivage",
+            "it": "Valutazione relativa all'archiviazione",
+            "en": "View on archiving"
+          },
+          "mandatory": false,
+          "multiple": false,
+          "isPartOfTitle": false,
+          "hiddenOnView": true,
+          "hideLabel": false,
+          "description": {
+            "de": "Mithilfe dieses Dropdown-Menüs gibt die publizierende Stelle an, ob es sich bei der Meldung um eine Archivmeldung handelt.",
+            "fr": "À l'aide de ce menu déroulant, l'entité de publication indique si l'annonce doit être archivée.",
+            "it": "Tramite questo menu a tendina, l’ente pubblicante indica se l’annuncio è da archiviare.",
+            "en": "Using this drop-down menu, the publishing entity provides an assessment of whether the announcement is archival."
+          },
+          "valueTypeConfig": {
+            "values": [
+              {
+                "key": "archivingTrue",
+                "label": {
+                  "de": "Die publizierende Stelle stuft die Meldung als archivierungswürdig ein.",
+                  "fr": "L'entité de publication estime que cette annonce doit être archivée.",
+                  "it": "L'ente pubblicante ritiene che l'annuncio sia archiviabile.",
+                  "en": "The publishing entity considers the announcement to be archivable."
+                }
+              },
+              {
+                "key": "archivingFalse",
+                "label": {
+                  "de": "Die publizierende Stelle erachtet die Meldung nicht als archivierungswürdig.",
+                  "fr": "L'entité de publication estime que cette annonce ne doit pas être archivée.",
+                  "it": "L'ente pubblicante non ritiene che l'annuncio sia da archiviare.",
+                  "en": "The publishing entity does not consider the announcement to be archivable."
+                }
+              }
+            ]
+          },
+          "defaultValue": "archivingFalse"
+        }
+      ],
+      "mandatoryTopics": [
+        "government"
+      ],
+      "allowedTopics": [
+        "environment",
+        "finance",
+        "infrastructure",
+        "government",
+        "citizenship",
+        "employment",
+        "social",
+        "estate",
+        "corporate",
+        "insolvency",
+        "market",
+        "property",
+        "justice"
+      ],
+      "publicityPeriod": {
+        "defaultValue": 2000,
+        "min": 2000,
+        "max": 2000
+      },
+      "livePublication": false,
+      "allowedPublicationDays": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ],
+      "exclusivePrimaryGazetteTypes": [
+        "MUNICIPAL"
+      ],
+      "price": "13.5",
+      "apiDiscount": "13.5",
+      "allowGeneratePDF": true,
+      "allowAccessViaInterface": true,
+      "affectedRegionType": "municipal",
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "201",
@@ -743,6 +1192,69 @@
       ],
       "elements": [
         {
+          "key": "primaryEntityItem",
+          "label": {
+            "de": "Inhalt der Bekanntmachung",
+            "fr": "Contenu de l'avis",
+            "it": "Contenuto del bando",
+            "en": "Content of the notice"
+          },
+          "mandatory": true,
+          "multiple": false,
+          "isPartOfTitle": true,
+          "hiddenOnView": false,
+          "hideLabel": true,
+          "description": {
+            "de": "Die individuelle deutsche Beschreibung dieses Elements folgt.",
+            "fr": "La description en français de cet élément suit.",
+            "it": "Di seguito è riportata la descrizione specifica in italiano di questo elemento.",
+            "en": "The individual description of this element in English follows."
+          },
+          "valueTypeConfig": {
+            "enableAddress": false
+          }
+        },
+        {
+          "key": "time",
+          "label": {
+            "de": "Datum/Zeit der Sitzung",
+            "fr": "Date/heure de la séance",
+            "it": "Data/ora della seduta",
+            "en": "Date/time of the meeting"
+          },
+          "mandatory": false,
+          "multiple": false,
+          "isPartOfTitle": true,
+          "hiddenOnView": false,
+          "hideLabel": false,
+          "description": {
+            "de": "Die individuelle deutsche Beschreibung dieses Elements folgt.",
+            "fr": "La description en français de cet élément suit.",
+            "it": "Di seguito è riportata la descrizione specifica in italiano di questo elemento.",
+            "en": "The individual description of this element in English follows."
+          }
+        },
+        {
+          "key": "requestDate",
+          "label": {
+            "de": "Datum des Antrags",
+            "fr": "Date de la demande",
+            "it": "Data della richiesta",
+            "en": "Date of the application"
+          },
+          "mandatory": false,
+          "multiple": false,
+          "isPartOfTitle": true,
+          "hiddenOnView": false,
+          "hideLabel": false,
+          "description": {
+            "de": "Die individuelle deutsche Beschreibung dieses Elements folgt.",
+            "fr": "La description en français de cet élément suit.",
+            "it": "Di seguito è riportata la descrizione specifica in italiano di questo elemento.",
+            "en": "The individual description of this element in English follows."
+          }
+        },
+        {
           "key": "responsibleAuthorityType",
           "label": {
             "de": "Verantwortliche Stelle",
@@ -752,7 +1264,7 @@
           },
           "mandatory": true,
           "multiple": false,
-          "isPartOfTitle": true,
+          "isPartOfTitle": false,
           "hiddenOnView": false,
           "hideLabel": false,
           "description": {
@@ -872,69 +1384,6 @@
           }
         },
         {
-          "key": "primaryEntityItem",
-          "label": {
-            "de": "Inhalt der Bekanntmachung",
-            "fr": "Contenu de l'avis",
-            "it": "Contenuto del bando",
-            "en": "Content of the notice"
-          },
-          "mandatory": true,
-          "multiple": false,
-          "isPartOfTitle": true,
-          "hiddenOnView": false,
-          "hideLabel": true,
-          "description": {
-            "de": "Die individuelle deutsche Beschreibung dieses Elements folgt.",
-            "fr": "La description en français de cet élément suit.",
-            "it": "Di seguito è riportata la descrizione specifica in italiano di questo elemento.",
-            "en": "The individual description of this element in English follows."
-          },
-          "valueTypeConfig": {
-            "enableAddress": false
-          }
-        },
-        {
-          "key": "time",
-          "label": {
-            "de": "Datum/Zeit der Sitzung",
-            "fr": "Date/heure de la séance",
-            "it": "Data/ora della seduta",
-            "en": "Date/time of the meeting"
-          },
-          "mandatory": false,
-          "multiple": false,
-          "isPartOfTitle": true,
-          "hiddenOnView": false,
-          "hideLabel": false,
-          "description": {
-            "de": "Die individuelle deutsche Beschreibung dieses Elements folgt.",
-            "fr": "La description en français de cet élément suit.",
-            "it": "Di seguito è riportata la descrizione specifica in italiano di questo elemento.",
-            "en": "The individual description of this element in English follows."
-          }
-        },
-        {
-          "key": "requestDate",
-          "label": {
-            "de": "Datum des Antrags",
-            "fr": "Date de la demande",
-            "it": "Data della richiesta",
-            "en": "Date of the application"
-          },
-          "mandatory": false,
-          "multiple": false,
-          "isPartOfTitle": true,
-          "hiddenOnView": false,
-          "hideLabel": false,
-          "description": {
-            "de": "Die individuelle deutsche Beschreibung dieses Elements folgt.",
-            "fr": "La description en français de cet élément suit.",
-            "it": "Di seguito è riportata la descrizione specifica in italiano di questo elemento.",
-            "en": "The individual description of this element in English follows."
-          }
-        },
-        {
           "key": "linkedAttachment",
           "label": {
             "de": "Anhang zur Meldung",
@@ -1021,6 +1470,7 @@
       "mandatoryTopics": [
         "government"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 365,
         "min": 30,
@@ -1047,8 +1497,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "202",
@@ -1331,86 +1780,6 @@
       ],
       "elements": [
         {
-          "key": "sequenceNumber",
-          "label": {
-            "de": "Ordnungsnummer",
-            "fr": "Numéro d'ordre",
-            "it": "Numero d'ordine",
-            "en": "Serial number"
-          },
-          "mandatory": false,
-          "multiple": false,
-          "isPartOfTitle": true,
-          "hiddenOnView": false,
-          "hideLabel": false,
-          "description": {
-            "de": "Eine Nummer zur Kategorisierung oder Ordnung von Bekanntmachungen innerhalb eines Meldungstyps, die auch für die Sortierung im Amtsblatt verwendet werden kann.",
-            "fr": "Un numéro permettant de catégoriser ou d'organiser les annonces au sein d'un type d'annonce et pouvant également servir à leur tri dans la feuille officielle.",
-            "it": "Un numero utilizzato per classificare o ordinare gli annunci all'interno di un tipo di pubblicazione e che può essere usato anche per l'ordinamento nel foglio ufficiale.",
-            "en": "A number used to categorise or organise announcements within a particular announcement type, which can be used to sort them in the gazette."
-          }
-        },
-        {
-          "key": "businessCaseType",
-          "label": {
-            "de": "Erlassform",
-            "fr": "Forme de l'acte législatif",
-            "it": "Tipo di atto normativo",
-            "en": "Form of enactment"
-          },
-          "mandatory": true,
-          "multiple": false,
-          "isPartOfTitle": false,
-          "hiddenOnView": false,
-          "hideLabel": false,
-          "description": {
-            "de": "Gibt die Form des Erlasses an.",
-            "fr": "Indique la forme de l'acte législatif.",
-            "it": "Indica la forma dell'atto normativo.",
-            "en": "Specifies the form of the enactment."
-          },
-          "valueTypeConfig": {
-            "values": [
-              {
-                "key": "publicLaw",
-                "label": {
-                  "de": "Gesetz ",
-                  "fr": "Loi",
-                  "it": "Legge",
-                  "en": "Law"
-                }
-              },
-              {
-                "key": "decree",
-                "label": {
-                  "de": "Dekret ",
-                  "fr": "Décret",
-                  "it": "Decreto",
-                  "en": "Decree"
-                }
-              },
-              {
-                "key": "ordinance",
-                "label": {
-                  "de": "Verordnung ",
-                  "fr": "Règlement",
-                  "it": "Regolamento",
-                  "en": "Regulation"
-                }
-              },
-              {
-                "key": "regulation",
-                "label": {
-                  "de": "Reglement",
-                  "fr": "Règlement",
-                  "it": "Regolamento",
-                  "en": "Rules"
-                }
-              }
-            ]
-          }
-        },
-        {
           "key": "primaryEntityItem",
           "label": {
             "de": "Information zur Bekanntmachung",
@@ -1552,6 +1921,75 @@
           }
         },
         {
+          "key": "businessCaseType",
+          "label": {
+            "de": "Erlassform",
+            "fr": "Forme de l'acte législatif",
+            "it": "Tipo di atto normativo",
+            "en": "Form of enactment"
+          },
+          "mandatory": true,
+          "multiple": false,
+          "isPartOfTitle": false,
+          "hiddenOnView": false,
+          "hideLabel": false,
+          "description": {
+            "de": "Gibt die Form des Erlasses an.",
+            "fr": "Indique la forme de l'acte législatif.",
+            "it": "Indica la forma dell'atto normativo.",
+            "en": "Specifies the form of the enactment."
+          },
+          "valueTypeConfig": {
+            "values": [
+              {
+                "key": "publicLaw",
+                "label": {
+                  "de": "Gesetz ",
+                  "fr": "Loi",
+                  "it": "Legge",
+                  "en": "Law"
+                }
+              },
+              {
+                "key": "decree",
+                "label": {
+                  "de": "Dekret ",
+                  "fr": "Décret",
+                  "it": "Decreto",
+                  "en": "Decree"
+                }
+              },
+              {
+                "key": "ordinance",
+                "label": {
+                  "de": "Verordnung ",
+                  "fr": "Règlement",
+                  "it": "Regolamento",
+                  "en": "Regulation"
+                }
+              },
+              {
+                "key": "regulation",
+                "label": {
+                  "de": "Reglement",
+                  "fr": "Règlement",
+                  "it": "Regolamento",
+                  "en": "Rules"
+                }
+              },
+              {
+                "key": "other",
+                "label": {
+                  "de": "Andere Erlassform",
+                  "fr": "Autre forme de décret",
+                  "it": "Altra forma di atto normativo",
+                  "en": "Other Form of Decree"
+                }
+              }
+            ]
+          }
+        },
+        {
           "key": "politicalLevelType",
           "label": {
             "de": "Politische Ebene",
@@ -1606,111 +2044,6 @@
                   "fr": "Ecclésiastique",
                   "it": "Ecclesiale",
                   "en": "Ecclesiastical"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "key": "lawCategory",
-          "label": {
-            "de": "Kategorie des Landesrechts",
-            "fr": "Catégorie du droit interne",
-            "it": "Categoria del diritto interno",
-            "en": "Category of Internal Law"
-          },
-          "mandatory": false,
-          "multiple": false,
-          "isPartOfTitle": false,
-          "hiddenOnView": false,
-          "hideLabel": false,
-          "description": {
-            "de": "Dient der Aufteilung in die neun Kategorien des Schweizer Landesrechts.",
-            "fr": "Sert à la classification selon les neuf catégories du droit interne suisse.",
-            "it": "Serve a suddividere il diritto interno svizzero nelle nove categorie.",
-            "en": "This serves to categorise the subject into the nine categories of Swiss internal law."
-          },
-          "valueTypeConfig": {
-            "values": [
-              {
-                "key": "lawCategory01",
-                "label": {
-                  "de": "1 Staat - Volk - Behörden",
-                  "fr": "1 État - Peuple - Autorités",
-                  "it": "1 Stato - Popolo - Autorità",
-                  "en": "1 State - People - Authorities"
-                }
-              },
-              {
-                "key": "lawCategory02",
-                "label": {
-                  "de": "2 Privatrecht - Zivilrechtspflege - Vollstreckung",
-                  "fr": "2 Droit privé - Procédure civile - Exécution",
-                  "it": "2 Diritto privato - Procedura civile - Esecuzione",
-                  "en": "2 Private law - Administration of civil justice - Enforcement"
-                }
-              },
-              {
-                "key": "lawCategory03",
-                "label": {
-                  "de": "3 Strafrecht - Strafrechtspflege - Strafvollzug",
-                  "fr": "3 Droit pénal - Procédure pénale - Exécution",
-                  "it": "3 Diritto penale - Procedura penale - Esecuzione",
-                  "en": "3 Criminal law - Administration of criminal justice - Execution of sentences"
-                }
-              },
-              {
-                "key": "lawCategory04",
-                "label": {
-                  "de": "4 Schule - Wissenschaft - Kultur",
-                  "fr": "4 École - Science - Culture",
-                  "it": "4 Scuola - Scienza - Cultura",
-                  "en": "4 Education - Science - Culture"
-                }
-              },
-              {
-                "key": "lawCategory05",
-                "label": {
-                  "de": "5 Landesverteidigung",
-                  "fr": "5 Défense nationale",
-                  "it": "5 Difesa nazionale in generale",
-                  "en": "5 National defence"
-                }
-              },
-              {
-                "key": "lawCategory06",
-                "label": {
-                  "de": "6 Finanzen",
-                  "fr": "6 Finances",
-                  "it": "6 Finanze",
-                  "en": "6 Finance"
-                }
-              },
-              {
-                "key": "lawCategory07",
-                "label": {
-                  "de": "7 Öffentliche Werke - Energie - Verkehr",
-                  "fr": "7 Travaux publics - Énergie - Transports et communications",
-                  "it": "7 Lavori pubblici - Energia - Trasporti e comunicazioni",
-                  "en": "7 Public works - Energy - Transport"
-                }
-              },
-              {
-                "key": "lawCategory08",
-                "label": {
-                  "de": "8 Gesundheit - Arbeit - Soziale Sicherheit",
-                  "fr": "8 Santé - Travail - Sécurité sociale",
-                  "it": "8 Sanità - Lavoro - Sicurezza sociale",
-                  "en": "8 Health - Employment - Social security"
-                }
-              },
-              {
-                "key": "lawCategory09",
-                "label": {
-                  "de": "9 Wirtschaft - Technische Zusammenarbeit",
-                  "fr": "9 Économie - Coopération technique",
-                  "it": "9 Economia - Cooperazione tecnica",
-                  "en": "9 Economy - Technical cooperation"
                 }
               }
             ]
@@ -1803,6 +2136,7 @@
       "mandatoryTopics": [
         "government"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 365,
         "min": 30,
@@ -1829,8 +2163,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "203",
@@ -1951,26 +2284,6 @@
         }
       ],
       "elements": [
-        {
-          "key": "sequenceNumber",
-          "label": {
-            "de": "Ordnungsnummer",
-            "fr": "Numéro d'ordre",
-            "it": "Numero d'ordine",
-            "en": "Serial number"
-          },
-          "mandatory": false,
-          "multiple": false,
-          "isPartOfTitle": true,
-          "hiddenOnView": false,
-          "hideLabel": false,
-          "description": {
-            "de": "A number used to categorise or organise announcements within a particular announcement type, which can be used to sort them in the gazette.",
-            "fr": "A number used to categorise or organise announcements within a particular announcement type, which can be used to sort them in the gazette.",
-            "it": "A number used to categorise or organise announcements within a particular announcement type, which can be used to sort them in the gazette.",
-            "en": "A number used to categorise or organise announcements within a particular announcement type, which can be used to sort them in the gazette."
-          }
-        },
         {
           "key": "businessCaseType",
           "label": {
@@ -2178,111 +2491,6 @@
           }
         },
         {
-          "key": "lawCategory",
-          "label": {
-            "de": "Kategorie des Landesrechts",
-            "fr": "Catégorie du droit interne",
-            "it": "Categoria del diritto interno",
-            "en": "Category of Internal Law"
-          },
-          "mandatory": false,
-          "multiple": false,
-          "isPartOfTitle": false,
-          "hiddenOnView": false,
-          "hideLabel": false,
-          "description": {
-            "de": "Dient der Aufteilung in die neun Kategorien des Schweizer Landesrechts.",
-            "fr": "Sert à la classification selon les neuf catégories du droit interne suisse.",
-            "it": "Serve a suddividere il diritto interno svizzero nelle nove categorie.",
-            "en": "This serves to categorise the subject into the nine categories of Swiss internal law."
-          },
-          "valueTypeConfig": {
-            "values": [
-              {
-                "key": "lawCategory01",
-                "label": {
-                  "de": "1 Staat - Volk - Behörden",
-                  "fr": "1 État - Peuple - Autorités",
-                  "it": "1 Stato - Popolo - Autorità",
-                  "en": "1 State - People - Authorities"
-                }
-              },
-              {
-                "key": "lawCategory02",
-                "label": {
-                  "de": "2 Privatrecht - Zivilrechtspflege - Vollstreckung",
-                  "fr": "2 Droit privé - Procédure civile - Exécution",
-                  "it": "2 Diritto privato - Procedura civile - Esecuzione",
-                  "en": "2 Private law - Administration of civil justice - Enforcement"
-                }
-              },
-              {
-                "key": "lawCategory03",
-                "label": {
-                  "de": "3 Strafrecht - Strafrechtspflege - Strafvollzug",
-                  "fr": "3 Droit pénal - Procédure pénale - Exécution",
-                  "it": "3 Diritto penale - Procedura penale - Esecuzione",
-                  "en": "3 Criminal law - Administration of criminal justice - Execution of sentences"
-                }
-              },
-              {
-                "key": "lawCategory04",
-                "label": {
-                  "de": "4 Schule - Wissenschaft - Kultur",
-                  "fr": "4 École - Science - Culture",
-                  "it": "4 Scuola - Scienza - Cultura",
-                  "en": "4 Education - Science - Culture"
-                }
-              },
-              {
-                "key": "lawCategory05",
-                "label": {
-                  "de": "5 Landesverteidigung",
-                  "fr": "5 Défense nationale",
-                  "it": "5 Difesa nazionale in generale",
-                  "en": "5 National defence"
-                }
-              },
-              {
-                "key": "lawCategory06",
-                "label": {
-                  "de": "6 Finanzen",
-                  "fr": "6 Finances",
-                  "it": "6 Finanze",
-                  "en": "6 Finance"
-                }
-              },
-              {
-                "key": "lawCategory07",
-                "label": {
-                  "de": "7 Öffentliche Werke - Energie - Verkehr",
-                  "fr": "7 Travaux publics - Énergie - Transports et communications",
-                  "it": "7 Lavori pubblici - Energia - Trasporti e comunicazioni",
-                  "en": "7 Public works - Energy - Transport"
-                }
-              },
-              {
-                "key": "lawCategory08",
-                "label": {
-                  "de": "8 Gesundheit - Arbeit - Soziale Sicherheit",
-                  "fr": "8 Santé - Travail - Sécurité sociale",
-                  "it": "8 Sanità - Lavoro - Sicurezza sociale",
-                  "en": "8 Health - Employment - Social security"
-                }
-              },
-              {
-                "key": "lawCategory09",
-                "label": {
-                  "de": "9 Wirtschaft - Technische Zusammenarbeit",
-                  "fr": "9 Économie - Coopération technique",
-                  "it": "9 Economia - Cooperazione tecnica",
-                  "en": "9 Economy - Technical cooperation"
-                }
-              }
-            ]
-          }
-        },
-        {
           "key": "linkedAttachment",
           "label": {
             "de": "Anhang zur Meldung",
@@ -2431,10 +2639,10 @@
         {
           "key": "referendum",
           "label": {
-            "de": "Referendumsvorlage",
-            "fr": "Projet soumis à référendum",
-            "it": "Proposta di referendum",
-            "en": "Referendum proposal"
+            "de": "Vorlage",
+            "fr": "Objet",
+            "it": "Oggetto",
+            "en": "Proposal"
           },
           "description": {
             "de": "In diesem Geschäftsfall werden Informationen zu «Referendumsvorlage» veröffentlicht.",
@@ -2851,6 +3059,7 @@
       "mandatoryTopics": [
         "government"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 365,
         "min": 30,
@@ -2877,8 +3086,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "205",
@@ -3340,7 +3548,7 @@
             "it": "Livello politico",
             "en": "Political level"
           },
-          "mandatory": false,
+          "mandatory": true,
           "multiple": false,
           "isPartOfTitle": false,
           "hiddenOnView": false,
@@ -3479,6 +3687,7 @@
       "mandatoryTopics": [
         "government"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 365,
         "min": 30,
@@ -3505,8 +3714,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "206",
@@ -4220,6 +4428,15 @@
                   "it": "Ingegneria idraulica",
                   "en": "Hydraulic engineering"
                 }
+              },
+              {
+                "key": "communicationSystem",
+                "label": {
+                  "de": "Mobilfunk",
+                  "fr": "Téléphonie mobile",
+                  "it": "Telefonia mobile",
+                  "en": "Mobile Communications"
+                }
               }
             ]
           }
@@ -4354,6 +4571,7 @@
       "mandatoryTopics": [
         "infrastructure"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -4380,8 +4598,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "208",
@@ -6106,6 +6323,7 @@
       "mandatoryTopics": [
         "environment"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -6132,8 +6350,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "211",
@@ -6772,6 +6989,7 @@
       "mandatoryTopics": [
         "infrastructure"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -6798,8 +7016,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "212",
@@ -7608,6 +7825,7 @@
       "mandatoryTopics": [
         "property"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -7634,8 +7852,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "214",
@@ -8669,6 +8886,7 @@
       "mandatoryTopics": [
         "employment"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -8695,8 +8913,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "217",
@@ -9185,6 +9402,7 @@
       "mandatoryTopics": [
         "employment"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -9211,8 +9429,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "218",
@@ -10581,6 +10798,7 @@
           "defaultValue": "archivingFalse"
         }
       ],
+      "mandatoryTopics": [],
       "allowedTopics": [
         "finance",
         "property",
@@ -10612,8 +10830,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true,
-      "mandatoryTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "221",
@@ -10893,6 +11110,7 @@
       "mandatoryTopics": [
         "infrastructure"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -10919,8 +11137,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "222",
@@ -11458,6 +11675,7 @@
       "mandatoryTopics": [
         "estate"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -11484,8 +11702,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "municipal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "224",
@@ -12388,6 +12605,7 @@
       "mandatoryTopics": [
         "employment"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -12414,8 +12632,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "303",
@@ -13092,6 +13309,7 @@
       "mandatoryTopics": [
         "citizenship"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -13118,8 +13336,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "304",
@@ -13406,6 +13623,7 @@
       "mandatoryTopics": [
         "citizenship"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -13432,8 +13650,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "municipal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "305",
@@ -13719,6 +13936,7 @@
       "mandatoryTopics": [
         "citizenship"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -13745,8 +13963,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "municipal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "306",
@@ -13913,6 +14130,7 @@
       "mandatoryTopics": [
         "citizenship"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -13939,8 +14157,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "municipal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "307",
@@ -14396,6 +14613,7 @@
       "mandatoryTopics": [
         "finance"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -14422,8 +14640,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "308",
@@ -14780,6 +14997,7 @@
       "mandatoryTopics": [
         "justice"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -14806,8 +15024,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "309",
@@ -15163,6 +15380,7 @@
       "mandatoryTopics": [
         "justice"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -15189,8 +15407,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "310",
@@ -15566,41 +15783,8 @@
             "it": "In questo caso vengono pubblicate informazioni su «Necrologio».",
             "en": "In this case, information about “Death notice” is published."
           },
-          "hasLegalBlock": true,
-          "legalNoticeDefault": {
-            "label": {
-              "de": "Rechtlicher Hinweis",
-              "fr": "Remarque légale",
-              "it": "Indicazione legale",
-              "en": "Legal Remedy"
-            },
-            "description": {
-              "de": "Hier kann der rechtliche Hinweis für diesen Geschäftsfall abgefüllt werden.",
-              "fr": "C'est ici que peuvent être renseignées les remarques légales relatives à cette catégorie.",
-              "it": "Qui è possibile inserire le indicazioni legali relative alla categoria in questione.",
-              "en": "The legal remark for this business case can be entered here."
-            }
-          },
-          "setContactDefault": true,
-          "deadlines": [
-            {
-              "label": {
-                "de": "Frist",
-                "fr": "Délai",
-                "it": "Termine",
-                "en": "Deadline"
-              },
-              "description": {
-                "de": "Das ist ein Textfeld um die Frist zu beschreiben.",
-                "fr": "Il s'agit d'un champ de texte permettant de décrire le délai.",
-                "it": "Questo è un campo di testo in cui inserire la descrizione del termine.",
-                "en": "This is a text field for describing the deadline."
-              },
-              "deadlineDefault": {
-                "type": "DATE"
-              }
-            }
-          ]
+          "hasLegalBlock": false,
+          "setContactDefault": false
         }
       ],
       "elements": [
@@ -15691,6 +15875,7 @@
       "mandatoryTopics": [
         "estate"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -15717,8 +15902,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "municipal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "312",
@@ -16236,6 +16420,7 @@
       "mandatoryTopics": [
         "estate"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -16262,8 +16447,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "313",
@@ -17074,6 +17258,7 @@
       "mandatoryTopics": [
         "corporate"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -17100,8 +17285,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "402",
@@ -17722,6 +17906,7 @@
       "mandatoryTopics": [
         "corporate"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 2000,
         "min": 2000,
@@ -17745,8 +17930,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "403",
@@ -18252,6 +18436,7 @@
       "mandatoryTopics": [
         "employment"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 91,
         "min": 31,
@@ -18275,8 +18460,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "404",
@@ -18442,6 +18626,7 @@
       "mandatoryTopics": [
         "infrastructure"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -18465,8 +18650,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "405",
@@ -18835,6 +19019,7 @@
       "mandatoryTopics": [
         "market"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 365,
         "min": 365,
@@ -18857,9 +19042,8 @@
       "apiDiscount": "10",
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
-      "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": false,
-      "allowedTopics": []
+      "affectedRegionType": "byContent",
+      "setDefaultAffectedRegion": false
     },
     {
       "announcementTypeId": "406",
@@ -19096,6 +19280,7 @@
       "mandatoryTopics": [
         "corporate"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 92,
         "min": 10,
@@ -19122,8 +19307,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "407",
@@ -19414,6 +19598,7 @@
       "mandatoryTopics": [
         "corporate"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 92,
         "min": 10,
@@ -19440,8 +19625,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "408",
@@ -19914,6 +20098,7 @@
       "mandatoryTopics": [
         "corporate"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 92,
         "min": 31,
@@ -19940,8 +20125,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "410",
@@ -20670,6 +20854,7 @@
       "mandatoryTopics": [
         "employment"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 92,
         "min": 31,
@@ -20696,8 +20881,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "502",
@@ -21013,6 +21197,7 @@
       "mandatoryTopics": [
         "finance"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -21036,8 +21221,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "504",
@@ -21253,6 +21437,7 @@
       "mandatoryTopics": [
         "justice"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -21279,8 +21464,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "505",
@@ -22741,6 +22925,7 @@
       "mandatoryTopics": [
         "insolvency"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 92,
         "min": 31,
@@ -22764,8 +22949,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "509",
@@ -23094,6 +23278,7 @@
       "mandatoryTopics": [
         "insolvency"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 92,
         "min": 31,
@@ -23117,8 +23302,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "510",
@@ -23841,6 +24025,7 @@
       "mandatoryTopics": [
         "insolvency"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 92,
         "min": 31,
@@ -23864,8 +24049,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "511",
@@ -24058,6 +24242,7 @@
       "mandatoryTopics": [
         "insolvency"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 92,
         "min": 31,
@@ -24081,8 +24266,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "512",
@@ -24594,6 +24778,7 @@
       "mandatoryTopics": [
         "insolvency"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 92,
         "min": 31,
@@ -24617,8 +24802,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "513",
@@ -25135,6 +25319,7 @@
       "mandatoryTopics": [
         "insolvency"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 92,
         "min": 31,
@@ -25161,8 +25346,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "601",
@@ -25761,6 +25945,7 @@
       "mandatoryTopics": [
         "employment"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -25787,8 +25972,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "602",
@@ -26074,7 +26258,7 @@
             "en": "Organisation following the change"
           },
           "mandatory": true,
-          "multiple": false,
+          "multiple": true,
           "isPartOfTitle": false,
           "hiddenOnView": false,
           "hideLabel": false,
@@ -26899,6 +27083,7 @@
       "mandatoryTopics": [
         "insolvency"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 92,
         "min": 31,
@@ -26925,8 +27110,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "604",
@@ -27312,6 +27496,7 @@
       "mandatoryTopics": [
         "justice"
       ],
+      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -27338,8 +27523,7 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true,
-      "allowedTopics": []
+      "setDefaultAffectedRegion": true
     },
     {
       "announcementTypeId": "999",
@@ -27386,12 +27570,12 @@
       ],
       "elements": [
         {
-          "key": "purpose",
+          "key": "notice",
           "label": {
-            "de": "Statischer Hinweistext auf PDF",
-            "fr": "Statischer Hinweistext auf PDF",
-            "it": "Statischer Hinweistext auf PDF",
-            "en": "Statischer Hinweistext auf PDF"
+            "de": "Statischer Hinweistext betreffend Originalmeldung als PDF",
+            "fr": "Texte d'information statique concernant l'annonce originale au format PDF",
+            "it": "Indizione informativa statica relativa all'annuncio originale in formato PDF",
+            "en": "Static remark regarding the original announcement as a PDF"
           },
           "mandatory": false,
           "multiple": false,
@@ -27399,10 +27583,10 @@
           "hiddenOnView": false,
           "hideLabel": true,
           "description": {
-            "de": "Enthält einen statischen Text mit Hinweis, wo die alte Meldung (Einzelmeldungs-PDF) zu finden ist.",
-            "fr": "Enthält einen statischen Text mit Hinweis, wo die alte Meldung (Einzelmeldungs-PDF) zu finden ist.",
-            "it": "Enthält einen statischen Text mit Hinweis, wo die alte Meldung (Einzelmeldungs-PDF) zu finden ist.",
-            "en": "Enthält einen statischen Text mit Hinweis, wo die alte Meldung (Einzelmeldungs-PDF) zu finden ist."
+            "de": "Enthält einen statischen Text mit dem Hinweis, wie die alte Meldung (Einzelmeldungs-PDF) bezogen werden kann.",
+            "fr": "Contient un texte statique indiquant comment obtenir l'ancienne annonce (fichier PDF d'annonce individuelle). ",
+            "it": "Contiene un testo statico che indica come è possibile ottenere l'annuncio vecchio (PDF dell'annuncio singolo).",
+            "en": "Contains a static text explaining how to obtain the old announcement (individual announcement PDF)."
           }
         },
         {
@@ -27426,23 +27610,23 @@
           }
         },
         {
-          "key": "notice",
+          "key": "hiddenKeywords",
           "label": {
-            "de": "Nichtsichtbarer Inhalt der alten Meldung ",
-            "fr": "Nichtsichtbarer Inhalt der alten Meldung ",
-            "it": "Nichtsichtbarer Inhalt der alten Meldung ",
-            "en": "Nichtsichtbarer Inhalt der alten Meldung "
+            "de": "Text der Originalmeldung (wird nicht angezeigt)",
+            "fr": "Texte de l'annonce original (non affiché)",
+            "it": "Testo dell’annuncio originale (non visualizzato)",
+            "en": "Text of the original announcement (not displayed)"
           },
           "mandatory": false,
           "multiple": false,
           "isPartOfTitle": false,
           "hiddenOnView": true,
-          "hideLabel": true,
+          "hideLabel": false,
           "description": {
-            "de": "Enthält den Inhalt der alten Meldung als Text zu Indexzwecken (Keyword-Suche).",
-            "fr": "Enthält den Inhalt der alten Meldung als Text zu Indexzwecken (Keyword-Suche).",
-            "it": "Enthält den Inhalt der alten Meldung als Text zu Indexzwecken (Keyword-Suche).",
-            "en": "Enthält den Inhalt der alten Meldung als Text zu Indexzwecken (Keyword-Suche)."
+            "de": "Enthält den Inhalt der Originalmeldung als Text zu Indexzwecken (Keyword-Suche).",
+            "fr": "Contient le contenu de l'annonce originale sous forme de texte à des fins d'indexation (recherche par mots-clés).",
+            "it": "Contiene il contenuto dell’annuncio originale in formato testo a fini di indicizzazione (ricerca per parole chiave).",
+            "en": "Contains the content of the original announcement as text for indexing purposes (keyword search)."
           },
           "valueTypeConfig": {
             "maxLen": 50000
@@ -27460,7 +27644,7 @@
           "multiple": false,
           "isPartOfTitle": false,
           "hiddenOnView": true,
-          "hideLabel": true,
+          "hideLabel": false,
           "description": {
             "de": "A number used to categorise or organise announcements within a particular announcement type, which can be used to sort them in the gazette.",
             "fr": "A number used to categorise or organise announcements within a particular announcement type, which can be used to sort them in the gazette.",

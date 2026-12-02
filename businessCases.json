@@ -89,6 +89,10 @@
       "description": "Used when a higher authority or supervisory body formally approves or validates a decision."
     },
     {
+      "key": "partialApproval",
+      "description": "Used when a higher authority or supervisory body formally approves or validates only part of a decision."
+    },
+    {
       "key": "enforcement",
       "description": "Used for the official entry into force, enactment, or executive execution of a final regulation or measure."
     },
@@ -247,6 +251,82 @@
     {
       "key": "evidenceRequest",
       "description": "A formal judicial request ordering a party or third party to produce specific documents, records, or physical evidence."
+    },
+    {
+      "key": "shippingRegister",
+      "description": "Used for official announcements, entries, amendments, or other legally relevant publications concerning the shipping register."
+    },
+    {
+      "key": "aircraftRegister",
+      "description": "Used for official announcements, entries, amendments, or other legally relevant publications concerning the aircraft register."
+    },
+    {
+      "key": "geographicalIndicationsRegister",
+      "description": "Used for official announcements, entries, amendments, or other legally relevant publications concerning protected designations of origin and geographical indications."
+    },
+    {
+      "key": "inheritanceTransfer",
+      "description": "Used for the formal transfer or assumption of an estate or inheritance by heirs, beneficiaries, or another legally entitled party."
+    },
+    {
+      "key": "proceduralRequest",
+      "description": "Used for a formal procedural order issued by a court or authority that sets a deadline and requires a party to take a specific action."
+    },
+    {
+      "key": "judgment",
+      "description": "Used for a formal judgment issued by a court that resolves a judicial matter or dispute."
+    },
+    {
+      "key": "proposedJudgment",
+      "description": "Used for a proposed judgment or judicial decision that is issued before becoming a final court judgment."
+    },
+    {
+      "key": "jobPosting",
+      "description": "Used for public announcements of job vacancies, recruitment opportunities, or open positions."
+    },
+    {
+      "key": "publicEvent",
+      "description": "Used for public announcements concerning events, public gatherings, or official occasions."
+    },
+    {
+      "key": "service",
+      "description": "Used for public announcements concerning services or service offerings provided to the public."
+    },
+    {
+      "key": "education",
+      "description": "Used for public announcements concerning education, training, schooling, or related educational matters."
+    },
+    {
+      "key": "appointmentAndResignation",
+      "description": "Used for official announcements concerning the appointment to office or resignation from an office or public function."
+    },
+    {
+      "key": "publicSpace",
+      "description": "Used for official informational announcements concerning the use, maintenance, availability, or organisation of public spaces."
+    },
+    {
+      "key": "publicService",
+      "description": "Used for official informational announcements concerning public services and services provided by public authorities."
+    },
+    {
+      "key": "healthAndSocial",
+      "description": "Used for official informational announcements concerning health, social affairs, welfare, or related public services."
+    },
+    {
+      "key": "financialAid",
+      "description": "Used for official informational announcements concerning grants, subsidies, financial assistance, or other public funding opportunities."
+    },
+    {
+      "key": "marketRegulation",
+      "description": "Used for official informational announcements concerning competition, market supervision, market regulation, or the opening of related investigations."
+    },
+    {
+      "key": "expropriation",
+      "description": "Used for formal expropriation procedures in which property rights or other legally protected rights are withdrawn or restricted for a public purpose."
+    },
+    {
+      "key": "enactment",
+      "description": "Represents a legally binding, consolidated legislative act (such as an ordinance, regulation, or directive) currently in force within the systematic compilation of laws."
     }
   ]
 }

@@ -3,10 +3,10 @@
     {
       "key": "government",
       "label": {
-        "de": "Politik, Staat und Wahlen",
-        "fr": "Politique, État et élections",
-        "it": "Politica, Stato ed elezioni",
-        "en": "Politics, Government and Elections"
+        "de": "Behörden, Politik und Volksrechte",
+        "fr": "Autorités, vie politique et droits populaires",
+        "it": "Autorità, politica e diritti dei cittadini",
+        "en": "Public authorities, politics and citizens’ rights"
       },
       "description": "This topic covers announcements relating to democratic processes, legislation and official orders. It includes parliamentary and government affairs, legislation and decrees, referendums, votes, elections and official orders."
     },
@@ -23,20 +23,20 @@
     {
       "key": "employment",
       "label": {
-        "de": "Arbeit, Bildung und Beschaffung",
-        "fr": "Travail, formation et marchés publics",
-        "it": "Lavoro, istruzione e appalti",
-        "en": "Work, Education and Procurement"
+        "de": "Arbeit, Wirtschaft und Beschaffung",
+        "fr": "Travail, économie et marchés publics",
+        "it": "Lavoro, economia e appalti",
+        "en": "Employment, the Economy and Procurement"
       },
       "description": "This topic covers announcements on the labour market, professional licences and public procurement. It includes the declaration of collective labour agreements as generally binding, working time permits, labour market monitoring, entries in the register of lawyers or notaries, as well as tenders and awards in public procurement."
     },
     {
       "key": "social",
       "label": {
-        "de": "Gesundheit und Soziales",
-        "fr": "Santé et affaires sociales",
-        "it": "Salute e affari sociali",
-        "en": "Health and social affairs"
+        "de": "Sicherheit, Gesundheit und Soziales",
+        "fr": "Sécurité, santé et affaires sociales",
+        "it": "Sicurezza, salute e affari sociali",
+        "en": "Safety, Health and Social Affairs"
       },
       "description": "This topic covers announcements on public health, social security and the protection of individuals. It includes child and adult protection (KESB), notices regarding foodstuffs and consumer goods, as well as official measures by authorities in the healthcare sector."
     },
@@ -103,22 +103,32 @@
     {
       "key": "infrastructure",
       "label": {
-        "de": "Bau, Umwelt, Verkehr und Raumplanung",
-        "fr": "Construction, environnement, transports et aménagement du territoire",
-        "it": "Edilizia, ambiente, trasporti e pianificazione del territorio",
-        "en": "Construction, environment, transport and spatial planning"
+        "de": "Bau, Verkehr und Infrastruktur",
+        "fr": "Construction, transports et infrastructures",
+        "it": "Edilizia, trasporti e infrastrutture",
+        "en": "Construction, transports et infrastructures"
       },
-      "description": "This topic covers announcements regarding the physical design of the living environment, infrastructure and the protection of natural resources. It includes private construction projects, planning proposals, infrastructure projects, national road construction, environmental and land use, traffic regulations, licences, special uses and the preservation of historic buildings."
+      "description": "This topic covers announcements relating to construction projects, transport routes and technical infrastructure. It includes roads, traffic measures, infrastructure projects, concessions and special uses."
     },
     {
       "key": "justice",
       "label": {
-        "de": "Strafrecht und Vollzug",
-        "fr": "Droit pénal et exécution des peines",
-        "it": "Diritto penale ed esecuzione penale",
-        "en": "Criminal law and enforcement"
+        "de": "Justiz und Rechtspflege",
+        "fr": "Justice et administration de la justice",
+        "it": "Giustizia e amministrazione della giustizia",
+        "en": "Justice and the administration of justice"
       },
       "description": "This topic covers announcements regarding criminal court judgements and security police sanctions. It includes criminal law announcements, the enforcement of sentences and administrative measures relating to road traffic."
+    },
+    {
+      "key": "environment",
+      "label": {
+        "de": "Raumplanung, Umwelt und Landschaft",
+        "fr": "Aménagement du territoire, environnement et paysage",
+        "it": "Pianificazione territoriale, ambiente e paesaggio",
+        "en": "Spatial Planning, Environment and Landscape"
+      },
+      "description": "This topic covers announcements relating to spatial and land-use planning, environmental and nature protection, land use, forests, waters, landscape and protection measures."
     }
   ]
 }

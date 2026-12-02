@@ -41,6 +41,10 @@
       "description": "The publishing entity considers the announcement to be archivable."
     },
     {
+      "key": "authenticationOfficer",
+      "description": "Professional register category for persons officially authorised to draw up, certify, or authenticate public deeds and instruments."
+    },
+    {
       "key": "bearerBond",
       "description": "Security instrument representing a bond or debt obligation payable to the bearer."
     },
@@ -91,6 +95,10 @@
     {
       "key": "capital",
       "description": "Classification for announcements tracking corporate share capital increases, reductions, or structural shifts."
+    },
+    {
+      "key": "certificateOfCompetence",
+      "description": "Professional qualification category for an officially recognised certificate confirming the required professional competence."
     },
     {
       "key": "church",
@@ -189,6 +197,10 @@
       "description": "Corporate or insolvency notification issuing a formal call to creditors to submit outstanding financial claims."
     },
     {
+      "key": "decree",
+      "description": "Decision taken without the direct involvement of Parliament  "
+    },
+    {
       "key": "deforestation",
       "description": "Regulatory classification for the permanent clearing or removal of forested areas."
     },
@@ -207,6 +219,10 @@
     {
       "key": "designPlan",
       "description": "A specific spatial development or architectural design master plan."
+    },
+    {
+      "key": "developmentPlan",
+      "description": "A detailed land-use plan defining the infrastructure and access required for the development of an area, including roads, utilities, and other essential services."
     },
     {
       "key": "districtPlan",
@@ -229,6 +245,10 @@
       "description": "Regulatory business branch category for public entertainment industries, night-time venues, and travelling showmen/fairgrounds."
     },
     {
+      "key": "euEftaLawyer",
+      "description": "Professional register category for lawyers from EU or EFTA states recorded in the corresponding official register."
+    },
+    {
       "key": "exceptionHolidayWorkYouth",
       "description": "Exceptional labour law permit granting public holiday work allowances specifically for employed minors/youths."
     },
@@ -243,6 +263,10 @@
     {
       "key": "extraordinary",
       "description": "Corporate assembly type representing an extraordinary general meeting of shareholders."
+    },
+    {
+      "key": "financialDetermination",
+      "description": "Used for official determinations of financial obligations, charges, fees, tariffs, contributions, or other amounts set by a public authority."
     },
     {
       "key": "first",
@@ -283,6 +307,10 @@
     {
       "key": "health",
       "description": "Administrative enforcement measures, quarantine regulations, or local safety orders regarding human or animal health defense."
+    },
+    {
+      "key": "heritageProtection",
+      "description": "Official decisions, regulations, or directives aimed at protecting and preserving historical buildings, cultural heritage sites, monuments, or other objects of architectural or historical significance."
     },
     {
       "key": "holidayWork",
@@ -387,6 +415,50 @@
     {
       "key": "landUsePlan",
       "description": "The primary statutory municipal zoning or general land-use layout plan."
+    },
+    {
+      "key": "lawCategory01",
+      "description": "Is category \"1 State - People - Authorities\" of Swiss Interal Law (https://www.fedlex.admin.ch/en/cc/internal-law/1)."
+    },
+    {
+      "key": "lawCategory02",
+      "description": "Is category \"2 Private law - Administration of civil justice - Enforcement\" of Swiss Interal Law (https://www.fedlex.admin.ch/en/cc/internal-law/2)."
+    },
+    {
+      "key": "lawCategory03",
+      "description": "Is category \"3 Criminal law - Administration of criminal justice - Execution of sentences\" of Swiss Interal Law (https://www.fedlex.admin.ch/en/cc/internal-law/3)."
+    },
+    {
+      "key": "lawCategory04",
+      "description": "Is category \"4 Education - Science - Culture\" of Swiss Interal Law (https://www.fedlex.admin.ch/en/cc/internal-law/4)."
+    },
+    {
+      "key": "lawCategory05",
+      "description": "Is category \"5 National defence\" of Swiss Interal Law (https://www.fedlex.admin.ch/en/cc/internal-law/5)."
+    },
+    {
+      "key": "lawCategory06",
+      "description": "Is category \"6 Finance\" of Swiss Interal Law (https://www.fedlex.admin.ch/en/cc/internal-law/6)."
+    },
+    {
+      "key": "lawCategory07",
+      "description": "Is category \"7 Public works - Energy - Transport\" of Swiss Interal Law (https://www.fedlex.admin.ch/en/cc/internal-law/7)."
+    },
+    {
+      "key": "lawCategory08",
+      "description": "Is category \"8 Health - Employment - Social security\" of Swiss Interal Law (https://www.fedlex.admin.ch/en/cc/internal-law/8)."
+    },
+    {
+      "key": "lawCategory09",
+      "description": "Is category \"9 Economy - Technical cooperation\" of Swiss Interal Law (https://www.fedlex.admin.ch/en/cc/internal-law/9)."
+    },
+    {
+      "key": "lawyer",
+      "description": "Professional register category for entries relating to lawyers admitted to or recorded in an official lawyers' register."
+    },
+    {
+      "key": "lawyerPatent",
+      "description": "Professional qualification category for an official cantonal lawyer's licence or patent authorising the practice of law."
     },
     {
       "key": "legalForm",
@@ -533,6 +605,10 @@
       "description": "Insolvency procedure mode indicating that a step is executed without an invitation to the meeting of creditors."
     },
     {
+      "key": "notary",
+      "description": "Professional register category for entries relating to notaries admitted to or recorded in an official notaries' register."
+    },
+    {
       "key": "notice",
       "description": "Procedural type for general, informative public announcements and public notifications."
     },
@@ -551,6 +627,10 @@
     {
       "key": "onCallSundayWork",
       "description": "Labour law permit authorizing regular on-call readiness duties specifically executed on Sundays."
+    },
+    {
+      "key": "ordinance",
+      "description": "Regulation"
     },
     {
       "key": "ordinary",
@@ -595,6 +675,10 @@
     {
       "key": "placeHolder",
       "description": "System fallback code utilized as a generic placeholder value for undefined entries."
+    },
+    {
+      "key": "planningZone",
+      "description": "A designated area subject to temporary planning restrictions to safeguard future spatial development or land-use planning objectives."
     },
     {
       "key": "pledgeRealization",
@@ -649,6 +733,10 @@
       "description": "Resource usage category dedicated to raw material extraction, quarrying, and mining operations."
     },
     {
+      "key": "reRegistration",
+      "description": "Register status category used following the restoration or re-registration of an entity."
+    },
+    {
       "key": "referendumPetition",
       "description": "A formal request or petition launched by citizens to demand a popular vote on a decree passed by an authority."
     },
@@ -665,16 +753,16 @@
       "description": "Security instrument representing a registered or named mortgage certificate."
     },
     {
+      "key": "regulation",
+      "description": "Reglement"
+    },
+    {
       "key": "renewedRegistration",
       "description": "Register status category used following a renewed registration of an entity."
     },
     {
       "key": "report",
       "description": "Corporate governance category dedicated to the publication of the annual report or corporate financial review."
-    },
-    {
-      "key": "reRegistration",
-      "description": "Register status category used following the restoration or re-registration of an entity."
     },
     {
       "key": "resignation",
@@ -725,12 +813,12 @@
       "description": "Security instrument representing a share certificate or registered share."
     },
     {
-      "key": "shareholdingsDisclosure",
-      "description": "Corporate governance category regarding the mandatory public disclosure of significant shareholdings or equity thresholds."
-    },
-    {
       "key": "shareParticipationCapital",
       "description": "Corporate equity tracking category combining both voting share capital and non-voting participation capital."
+    },
+    {
+      "key": "shareholdingsDisclosure",
+      "description": "Corporate governance category regarding the mandatory public disclosure of significant shareholdings or equity thresholds."
     },
     {
       "key": "sharesCancellation",
@@ -857,6 +945,10 @@
       "description": "Legal entitlement category for the increased or special utilization of public land and public infrastructure (Sondernutzung)."
     },
     {
+      "key": "venia",
+      "description": "Professional authorisation category for a specific official admission or professional entitlement designated as a Venia."
+    },
+    {
       "key": "water",
       "description": "Legal entitlement category for the formal grant or concession of water rights."
     },
@@ -869,40 +961,32 @@
       "description": "Announcements regarding seasonal hunting/fishing quotas, wildlife protection areas, and environmental hunting laws."
     },
     {
-      "key": "lawCategory01",
-      "description": "Is category \"1 State - People - Authorities\" of Swiss Interal Law (https://www.fedlex.admin.ch/en/cc/internal-law/1)."
+      "key": "civilJudicialLaw",
+      "description": "Judicial decision category for matters of civil law, excluding debt enforcement and bankruptcy law."
     },
     {
-      "key": "lawCategory02",
-      "description": "Is category \"2 Private law - Administration of civil justice - Enforcement\" of Swiss Interal Law (https://www.fedlex.admin.ch/en/cc/internal-law/2)."
+      "key": "criminalJudicialLaw",
+      "description": "Judicial decision category for criminal-law matters, limited to judgments issued by courts."
     },
     {
-      "key": "lawCategory03",
-      "description": "Is category \"3 Criminal law - Administration of criminal justice - Execution of sentences\" of Swiss Interal Law (https://www.fedlex.admin.ch/en/cc/internal-law/3)."
+      "key": "administrativeSocialInsuranceLaw",
+      "description": "Judicial decision category for matters of administrative law and social insurance law."
     },
     {
-      "key": "lawCategory04",
-      "description": "Is category \"4 Education - Science - Culture\" of Swiss Interal Law (https://www.fedlex.admin.ch/en/cc/internal-law/4)."
+      "key": "publicConstitutionalLaw",
+      "description": "Judicial decision category for matters of public law and constitutional jurisdiction."
     },
     {
-      "key": "lawCategory05",
-      "description": "Is category \"5 National defence\" of Swiss Interal Law (https://www.fedlex.admin.ch/en/cc/internal-law/5)."
+      "key": "communicationSystem",
+      "description": "A cellular network is a type of infrastructure project."
     },
     {
-      "key": "lawCategory06",
-      "description": "Is category \"6 Finance\" of Swiss Interal Law (https://www.fedlex.admin.ch/en/cc/internal-law/6)."
+      "key": "municipalCharter",
+      "description": "Fundamental constitutional charter of a municipality (Gemeindeordnung) approved by the municipal electorate."
     },
     {
-      "key": "lawCategory07",
-      "description": "Is category \"7 Public works - Energy - Transport\" of Swiss Interal Law (https://www.fedlex.admin.ch/en/cc/internal-law/7)."
-    },
-    {
-      "key": "lawCategory08",
-      "description": "Is category \"8 Health - Employment - Social security\" of Swiss Interal Law (https://www.fedlex.admin.ch/en/cc/internal-law/8)."
-    },
-    {
-      "key": "lawCategory09",
-      "description": "Is category \"9 Economy - Technical cooperation\" of Swiss Interal Law (https://www.fedlex.admin.ch/en/cc/internal-law/9)."
+      "key": "directive",
+      "description": "Administrative guideline or internal instruction issued by the municipal council or administration (Richtlinie / Weisung)."
     }
   ]
 }
