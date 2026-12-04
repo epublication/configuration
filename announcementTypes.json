@@ -2211,15 +2211,48 @@
             "it": "Platzhalter",
             "en": "Platzhalter"
           },
-          "hasLegalBlock": false,
-          "setContactDefault": false
+          "hasLegalBlock": true,
+          "legalNoticeDefault": {
+            "label": {
+              "de": "Rechtlicher Hinweis",
+              "fr": "Remarque légale",
+              "it": "Indicazione legale",
+              "en": "Legal Remedy"
+            },
+            "description": {
+              "de": "Beschreibungstext folgt.",
+              "fr": "Beschreibungstext folgt.",
+              "it": "Beschreibungstext folgt.",
+              "en": "Beschreibungstext folgt."
+            }
+          },
+          "setContactDefault": true,
+          "deadlines": [
+            {
+              "label": {
+                "de": "Frist",
+                "fr": "Frist",
+                "it": "Frist",
+                "en": "Frist"
+              },
+              "description": {
+                "de": "Beschreibung folgt.",
+                "fr": "Beschreibung folgt.",
+                "it": "Beschreibung folgt.",
+                "en": "Beschreibung folgt."
+              },
+              "deadlineDefault": {
+                "type": "DAYS"
+              }
+            }
+          ]
         },
         {
           "key": "change",
           "label": {
             "de": "Änderung der Anordnung",
             "fr": "Modification de l'injonction",
-            "it": "Modifica dell'ingiunzione",
+            "it": "Proroga dell'ingiunzione",
             "en": "Amendment of order"
           },
           "description": {
@@ -2228,8 +2261,41 @@
             "it": "Platzhalter",
             "en": "Platzhalter"
           },
-          "hasLegalBlock": false,
-          "setContactDefault": false
+          "hasLegalBlock": true,
+          "legalNoticeDefault": {
+            "label": {
+              "de": "Rechtlicher Hinweis",
+              "fr": "Remarque légale",
+              "it": "Indicazione legale",
+              "en": "Legal Remedy"
+            },
+            "description": {
+              "de": "Beschreibungstext folgt.",
+              "fr": "Beschreibungstext folgt.",
+              "it": "Beschreibungstext folgt.",
+              "en": "Beschreibungstext folgt."
+            }
+          },
+          "setContactDefault": true,
+          "deadlines": [
+            {
+              "label": {
+                "de": "Frist",
+                "fr": "Frist",
+                "it": "Frist",
+                "en": "Frist"
+              },
+              "description": {
+                "de": "Beschreibung folgt.",
+                "fr": "Beschreibung folgt.",
+                "it": "Beschreibung folgt.",
+                "en": "Beschreibung folgt."
+              },
+              "deadlineDefault": {
+                "type": "DAYS"
+              }
+            }
+          ]
         },
         {
           "key": "newVersion",
@@ -2245,8 +2311,41 @@
             "it": "Platzhalter",
             "en": "Platzhalter"
           },
-          "hasLegalBlock": false,
-          "setContactDefault": false
+          "hasLegalBlock": true,
+          "legalNoticeDefault": {
+            "label": {
+              "de": "Rechtlicher Hinweis",
+              "fr": "Remarque légale",
+              "it": "Indicazione legale",
+              "en": "Legal Remedy"
+            },
+            "description": {
+              "de": "Beschreibungstext folgt.",
+              "fr": "Beschreibungstext folgt.",
+              "it": "Beschreibungstext folgt.",
+              "en": "Beschreibungstext folgt."
+            }
+          },
+          "setContactDefault": true,
+          "deadlines": [
+            {
+              "label": {
+                "de": "Frist",
+                "fr": "Frist",
+                "it": "Frist",
+                "en": "Frist"
+              },
+              "description": {
+                "de": "Beschreibung folgt.",
+                "fr": "Beschreibung folgt.",
+                "it": "Beschreibung folgt.",
+                "en": "Beschreibung folgt."
+              },
+              "deadlineDefault": {
+                "type": "DAYS"
+              }
+            }
+          ]
         },
         {
           "key": "revocation",
@@ -2262,15 +2361,48 @@
             "it": "Platzhalter",
             "en": "Platzhalter"
           },
-          "hasLegalBlock": false,
-          "setContactDefault": false
+          "hasLegalBlock": true,
+          "legalNoticeDefault": {
+            "label": {
+              "de": "Rechtlicher Hinweis",
+              "fr": "Remarque légale",
+              "it": "Indicazione legale",
+              "en": "Legal Remedy"
+            },
+            "description": {
+              "de": "Beschreibungstext folgt.",
+              "fr": "Beschreibungstext folgt.",
+              "it": "Beschreibungstext folgt.",
+              "en": "Beschreibungstext folgt."
+            }
+          },
+          "setContactDefault": true,
+          "deadlines": [
+            {
+              "label": {
+                "de": "Frist",
+                "fr": "Frist",
+                "it": "Frist",
+                "en": "Frist"
+              },
+              "description": {
+                "de": "Beschreibung folgt.",
+                "fr": "Beschreibung folgt.",
+                "it": "Beschreibung folgt.",
+                "en": "Beschreibung folgt."
+              },
+              "deadlineDefault": {
+                "type": "DAYS"
+              }
+            }
+          ]
         },
         {
           "key": "participation",
           "label": {
             "de": "Rechtliches Gehör / Vorankündigung",
             "fr": "Droit d'être entendu / Avis préalable",
-            "it": "Diritto di essere sentiti / Avviso prev.",
+            "it": "Diritto di essere ascoltati / Preavviso",
             "en": "Right to be heard / Prior notice"
           },
           "description": {
@@ -2279,8 +2411,41 @@
             "it": "Platzhalter",
             "en": "Platzhalter"
           },
-          "hasLegalBlock": false,
-          "setContactDefault": false
+          "hasLegalBlock": true,
+          "legalNoticeDefault": {
+            "label": {
+              "de": "Rechtlicher Hinweis",
+              "fr": "Remarque légale",
+              "it": "Indicazione legale",
+              "en": "Legal Remedy"
+            },
+            "description": {
+              "de": "Beschreibungstext folgt.",
+              "fr": "Beschreibungstext folgt.",
+              "it": "Beschreibungstext folgt.",
+              "en": "Beschreibungstext folgt."
+            }
+          },
+          "setContactDefault": true,
+          "deadlines": [
+            {
+              "label": {
+                "de": "Frist",
+                "fr": "Frist",
+                "it": "Frist",
+                "en": "Frist"
+              },
+              "description": {
+                "de": "Beschreibung folgt.",
+                "fr": "Beschreibung folgt.",
+                "it": "Beschreibung folgt.",
+                "en": "Beschreibung folgt."
+              },
+              "deadlineDefault": {
+                "type": "DAYS"
+              }
+            }
+          ]
         }
       ],
       "elements": [
@@ -4432,9 +4597,9 @@
               {
                 "key": "communicationSystem",
                 "label": {
-                  "de": "Mobilfunk",
-                  "fr": "Téléphonie mobile",
-                  "it": "Telefonia mobile",
+                  "de": "Mobilfunkanlage",
+                  "fr": "Réseau de téléphonie mobile",
+                  "it": "Impianto di telefonia mobile",
                   "en": "Mobile Communications"
                 }
               }
@@ -5161,7 +5326,7 @@
           "mandatory": false,
           "multiple": true,
           "isPartOfTitle": true,
-          "hiddenOnView": false,
+          "hiddenOnView": true,
           "hideLabel": false,
           "description": {
             "de": "Die individuelle deutsche Beschreibung dieses Elements folgt.",
@@ -5294,6 +5459,26 @@
           },
           "valueTypeConfig": {
             "enableAddress": false
+          }
+        },
+        {
+          "key": "requestingAuthority",
+          "label": {
+            "de": "Gesuchstellende Partei",
+            "fr": "Partie requérante",
+            "it": "Parte richiedente",
+            "en": "Applicant"
+          },
+          "mandatory": false,
+          "multiple": false,
+          "isPartOfTitle": false,
+          "hiddenOnView": false,
+          "hideLabel": false,
+          "description": {
+            "de": "The free-text name of the specific body, department, or court that officially requested a case.",
+            "fr": "The free-text name of the specific body, department, or court that officially requested a case.",
+            "it": "The free-text name of the specific body, department, or court that officially requested a case.",
+            "en": "The free-text name of the specific body, department, or court that officially requested a case."
           }
         },
         {
@@ -5724,7 +5909,7 @@
           "mandatory": true,
           "multiple": true,
           "isPartOfTitle": true,
-          "hiddenOnView": false,
+          "hiddenOnView": true,
           "hideLabel": false,
           "description": {
             "de": "Die individuelle deutsche Beschreibung dieses Elements folgt.",
@@ -5755,10 +5940,10 @@
               {
                 "key": "deforestation",
                 "label": {
-                  "de": "Forstwirtschaft und Rodung ",
-                  "fr": "Sylviculture et déboisement",
-                  "it": "Silvicoltura e disboscamento",
-                  "en": "Forestry and deforestation"
+                  "de": "Forstwirtschaft, Rodung und Baumfällung",
+                  "fr": "Sylviculture, défrichement et abattage d'arbres",
+                  "it": "Silvicoltura, disboscamento e abbattimento di alberi",
+                  "en": "Forestry, Clearing, and Tree Felling"
                 }
               },
               {
@@ -6379,6 +6564,63 @@
       ],
       "businessCases": [
         {
+          "key": "issuing",
+          "label": {
+            "de": "Ausschreibung",
+            "fr": "Appel d'offres",
+            "it": "Bando di gara",
+            "en": "Tender"
+          },
+          "description": {
+            "de": "In diesem Geschäftsfall werden Informationen zu «Ausschreibung» veröffentlicht.",
+            "fr": "Dans ce cas, des informations sur « Appel d'offres » sont publiées.",
+            "it": "In questo caso vengono pubblicate informazioni su «Bando di gara».",
+            "en": "In this case, information about “Tender” is published."
+          },
+          "hasLegalBlock": true,
+          "legalNoticeDefault": {
+            "label": {
+              "de": "Rechtlicher Hinweis",
+              "fr": "Remarque légale",
+              "it": "Indicazione legale",
+              "en": "Legal Remedy"
+            },
+            "description": {
+              "de": "Textfeld zum Beschreiben des rechtlichen Hinweises.",
+              "fr": "Champ de texte permettant de décrire les remarques légales.",
+              "it": "Campo di testo per la descrizione delle indicazioni legali.",
+              "en": "Text field for describing the legal remark."
+            },
+            "defaultText": {
+              "de": "Beschreibung folgt",
+              "fr": "Beschreibung folgt",
+              "it": "Beschreibung folgt",
+              "en": "Beschreibung folgt"
+            }
+          },
+          "setContactDefault": true,
+          "deadlines": [
+            {
+              "label": {
+                "de": "Frist",
+                "fr": "Délai",
+                "it": "Termine",
+                "en": "Deadline"
+              },
+              "description": {
+                "de": "Das ist ein Textfeld um die Frist zu beschreiben.",
+                "fr": "Il s'agit d'un champ de texte permettant de décrire le délai.",
+                "it": "Questo è un campo di testo in cui inserire la descrizione del termine.",
+                "en": "This is a text field for describing the deadline."
+              },
+              "deadlineDefault": {
+                "type": "DAYS",
+                "value": "30"
+              }
+            }
+          ]
+        },
+        {
           "key": "application",
           "label": {
             "de": "Gesuch",
@@ -6724,15 +6966,15 @@
         {
           "key": "businessCaseType",
           "label": {
-            "de": "Art der Rechts",
+            "de": "Art des Rechts",
             "fr": "Type de titre juridique",
             "it": "Tipo di titolo giuridico",
             "en": "Type of legal instrument"
           },
-          "mandatory": false,
+          "mandatory": true,
           "multiple": false,
-          "isPartOfTitle": false,
-          "hiddenOnView": false,
+          "isPartOfTitle": true,
+          "hiddenOnView": true,
           "hideLabel": false,
           "description": {
             "de": "Die individuelle deutsche Beschreibung dieses Elements folgt.",
@@ -6783,7 +7025,7 @@
           "mandatory": true,
           "multiple": false,
           "isPartOfTitle": true,
-          "hiddenOnView": false,
+          "hiddenOnView": true,
           "hideLabel": false,
           "description": {
             "de": "Die individuelle deutsche Beschreibung dieses Elements folgt.",
@@ -11957,6 +12199,49 @@
           "valueTypeConfig": {
             "enableAddress": false
           }
+        },
+        {
+          "key": "archivingType",
+          "label": {
+            "de": "Einschätzung zur Archivierungswürdigkeit",
+            "fr": "Évaluation relative à l'archivage",
+            "it": "Valutazione relativa all'archiviazione",
+            "en": "View on archiving"
+          },
+          "mandatory": false,
+          "multiple": false,
+          "isPartOfTitle": false,
+          "hiddenOnView": true,
+          "hideLabel": false,
+          "description": {
+            "de": "Mithilfe dieses Dropdown-Menüs gibt die publizierende Stelle an, ob es sich bei der Meldung um eine Archivmeldung handelt.",
+            "fr": "À l'aide de ce menu déroulant, l'entité de publication indique si l'annonce doit être archivée.",
+            "it": "Tramite questo menu a tendina, l’ente pubblicante indica se l’annuncio è da archiviare.",
+            "en": "Using this drop-down menu, the publishing entity provides an assessment of whether the announcement is archival."
+          },
+          "valueTypeConfig": {
+            "values": [
+              {
+                "key": "archivingTrue",
+                "label": {
+                  "de": "Die publizierende Stelle stuft die Meldung als archivierungswürdig ein.",
+                  "fr": "L'entité de publication estime que cette annonce doit être archivée.",
+                  "it": "L'ente pubblicante ritiene che l'annuncio sia archiviabile.",
+                  "en": "The publishing entity considers the announcement to be archivable."
+                }
+              },
+              {
+                "key": "archivingFalse",
+                "label": {
+                  "de": "Die publizierende Stelle erachtet die Meldung nicht als archivierungswürdig.",
+                  "fr": "L'entité de publication estime que cette annonce ne doit pas être archivée.",
+                  "it": "L'ente pubblicante non ritiene che l'annuncio sia da archiviare.",
+                  "en": "The publishing entity does not consider the announcement to be archivable."
+                }
+              }
+            ]
+          },
+          "defaultValue": "archivingFalse"
         }
       ],
       "mandatoryTopics": [
@@ -11981,9 +12266,6 @@
         "sun"
       ],
       "exclusivePrimaryGazetteTypes": [
-        "MUNICIPAL",
-        "REGIONAL",
-        "CANTONAL",
         "FEDERAL"
       ],
       "price": "13.5",
