@@ -2491,10 +2491,10 @@
               {
                 "key": "financialDetermination",
                 "label": {
-                  "de": "Finanzielle Festsetzung ",
-                  "fr": "Détermination financière",
-                  "it": "Determinazione finanziaria",
-                  "en": "Financial assessment"
+                  "de": "Finanzen und Steuerwesen",
+                  "fr": "Finances et fiscalité",
+                  "it": "Finanza e fiscalità",
+                  "en": "Finance and Taxation"
                 }
               }
             ]
@@ -5901,10 +5901,10 @@
         {
           "key": "proceedingType",
           "label": {
-            "de": "Art der Nutzung",
-            "fr": "Type d’utilisation",
-            "it": "Tipo di utilizzo",
-            "en": "Type of use"
+            "de": "Art der Nutzung / des Schutzes",
+            "fr": "Type d'utilisation / de protection",
+            "it": "Tipo di utilizzo / di protezione",
+            "en": "Type of Use / Protection"
           },
           "mandatory": true,
           "multiple": true,
@@ -7122,26 +7122,6 @@
           },
           "valueTypeConfig": {
             "enableAddress": false
-          }
-        },
-        {
-          "key": "notice",
-          "label": {
-            "de": "Angaben zum Projekt",
-            "fr": "Données relatives au projet",
-            "it": "Dati relativi al progetto",
-            "en": "Details of the project"
-          },
-          "mandatory": false,
-          "multiple": false,
-          "isPartOfTitle": false,
-          "hiddenOnView": false,
-          "hideLabel": false,
-          "description": {
-            "de": "Die individuelle deutsche Beschreibung dieses Elements folgt.",
-            "fr": "La description en français de cet élément suit.",
-            "it": "Di seguito è riportata la descrizione specifica in italiano di questo elemento.",
-            "en": "The individual description of this element in English follows."
           }
         },
         {
