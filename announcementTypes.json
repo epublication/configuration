@@ -874,6 +874,29 @@
           }
         },
         {
+          "key": "hiddenKeywords",
+          "label": {
+            "de": "Inhalte für Stichwortsuche, die nicht als Meldungsinhalt angezeigt werden",
+            "fr": "Contenus destinés à la recherche par mots clés qui ne s'affichent pas dans le contenu de l'annonce",
+            "it": "Contenuti per la ricerca per parola chiave che non vengono visualizzati come contenuto all'annuncio",
+            "en": "Content for keyword searches that is not displayed as announcement content"
+          },
+          "mandatory": false,
+          "multiple": false,
+          "isPartOfTitle": false,
+          "hiddenOnView": true,
+          "hideLabel": false,
+          "description": {
+            "de": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches.",
+            "fr": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches.",
+            "it": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches.",
+            "en": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches."
+          },
+          "valueTypeConfig": {
+            "maxLen": 50000
+          }
+        },
+        {
           "key": "archivingType",
           "label": {
             "de": "Einschätzung zur Archivierung",
@@ -1421,6 +1444,29 @@
             "fr": "Un fichier PDF contenant le contenu de l'annonce. Cette annexe fait partie intégrante du fichier PDF revêtu de la validité juridique et de l'édition complète.",
             "it": "Un file PDF contenente il testo dell'annuncio. Questo allegato diventa parte integrante del PDF con validità legale e dell'edizione completa.",
             "en": "A PDF containing the text of the announcement. This annex is part of the PDF with legal validity and the complete issue."
+          }
+        },
+        {
+          "key": "hiddenKeywords",
+          "label": {
+            "de": "Inhalte für Stichwortsuche, die nicht als Meldungsinhalt angezeigt werden",
+            "fr": "Contenus destinés à la recherche par mots clés qui ne s'affichent pas dans le contenu de l'annonce",
+            "it": "Contenuti per la ricerca per parola chiave che non vengono visualizzati come contenuto all'annuncio",
+            "en": "Content for keyword searches that is not displayed as announcement content"
+          },
+          "mandatory": false,
+          "multiple": false,
+          "isPartOfTitle": false,
+          "hiddenOnView": true,
+          "hideLabel": false,
+          "description": {
+            "de": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches.",
+            "fr": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches.",
+            "it": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches.",
+            "en": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches."
+          },
+          "valueTypeConfig": {
+            "maxLen": 50000
           }
         },
         {
@@ -2090,6 +2136,29 @@
           }
         },
         {
+          "key": "hiddenKeywords",
+          "label": {
+            "de": "Inhalte für Stichwortsuche, die nicht als Meldungsinhalt angezeigt werden",
+            "fr": "Contenus destinés à la recherche par mots clés qui ne s'affichent pas dans le contenu de l'annonce",
+            "it": "Contenuti per la ricerca per parola chiave che non vengono visualizzati come contenuto all'annuncio",
+            "en": "Content for keyword searches that is not displayed as announcement content"
+          },
+          "mandatory": false,
+          "multiple": false,
+          "isPartOfTitle": false,
+          "hiddenOnView": true,
+          "hideLabel": false,
+          "description": {
+            "de": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches.",
+            "fr": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches.",
+            "it": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches.",
+            "en": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches."
+          },
+          "valueTypeConfig": {
+            "maxLen": 50000
+          }
+        },
+        {
           "key": "archivingType",
           "label": {
             "de": "Einschätzung zur Archivierung",
@@ -2696,6 +2765,29 @@
           }
         },
         {
+          "key": "hiddenKeywords",
+          "label": {
+            "de": "Inhalte für Stichwortsuche, die nicht als Meldungsinhalt angezeigt werden",
+            "fr": "Contenus destinés à la recherche par mots clés qui ne s'affichent pas dans le contenu de l'annonce",
+            "it": "Contenuti per la ricerca per parola chiave che non vengono visualizzati come contenuto all'annuncio",
+            "en": "Content for keyword searches that is not displayed as announcement content"
+          },
+          "mandatory": false,
+          "multiple": false,
+          "isPartOfTitle": false,
+          "hiddenOnView": true,
+          "hideLabel": false,
+          "description": {
+            "de": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches.",
+            "fr": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches.",
+            "it": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches.",
+            "en": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches."
+          },
+          "valueTypeConfig": {
+            "maxLen": 50000
+          }
+        },
+        {
           "key": "archivingType",
           "label": {
             "de": "Einschätzung zur Archivierung",
@@ -3036,7 +3128,7 @@
           },
           "mandatory": true,
           "multiple": false,
-          "isPartOfTitle": true,
+          "isPartOfTitle": false,
           "hiddenOnView": true,
           "hideLabel": false,
           "description": {
@@ -3175,6 +3267,29 @@
             "fr": "Un fichier PDF contenant le contenu de l'annonce. Cette annexe fait partie intégrante du fichier PDF revêtu de la validité juridique et de l'édition complète.",
             "it": "Un file PDF contenente il testo dell'annuncio. Questo allegato diventa parte integrante del PDF con validità legale e dell'edizione completa.",
             "en": "A PDF containing the text of the announcement. This annex is part of the PDF with legal validity and the complete issue."
+          }
+        },
+        {
+          "key": "hiddenKeywords",
+          "label": {
+            "de": "Inhalte für Stichwortsuche, die nicht als Meldungsinhalt angezeigt werden",
+            "fr": "Contenus destinés à la recherche par mots clés qui ne s'affichent pas dans le contenu de l'annonce",
+            "it": "Contenuti per la ricerca per parola chiave che non vengono visualizzati come contenuto all'annuncio",
+            "en": "Content for keyword searches that is not displayed as announcement content"
+          },
+          "mandatory": false,
+          "multiple": false,
+          "isPartOfTitle": false,
+          "hiddenOnView": true,
+          "hideLabel": false,
+          "description": {
+            "de": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches.",
+            "fr": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches.",
+            "it": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches.",
+            "en": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches."
+          },
+          "valueTypeConfig": {
+            "maxLen": 50000
           }
         },
         {
@@ -3803,6 +3918,29 @@
             "fr": "Un fichier PDF contenant le contenu de l'annonce. Cette annexe fait partie intégrante du fichier PDF revêtu de la validité juridique et de l'édition complète.",
             "it": "Un file PDF contenente il testo dell'annuncio. Questo allegato diventa parte integrante del PDF con validità legale e dell'edizione completa.",
             "en": "A PDF containing the text of the announcement. This annex is part of the PDF with legal validity and the complete issue."
+          }
+        },
+        {
+          "key": "hiddenKeywords",
+          "label": {
+            "de": "Inhalte für Stichwortsuche, die nicht als Meldungsinhalt angezeigt werden",
+            "fr": "Contenus destinés à la recherche par mots clés qui ne s'affichent pas dans le contenu de l'annonce",
+            "it": "Contenuti per la ricerca per parola chiave che non vengono visualizzati come contenuto all'annuncio",
+            "en": "Content for keyword searches that is not displayed as announcement content"
+          },
+          "mandatory": false,
+          "multiple": false,
+          "isPartOfTitle": false,
+          "hiddenOnView": true,
+          "hideLabel": false,
+          "description": {
+            "de": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches.",
+            "fr": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches.",
+            "it": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches.",
+            "en": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches."
+          },
+          "valueTypeConfig": {
+            "maxLen": 50000
           }
         },
         {
@@ -5647,18 +5785,18 @@
       ],
       "businessCases": [
         {
-          "key": "application",
+          "key": "inspection",
           "label": {
-            "de": "Gesuch",
-            "fr": "Demande",
-            "it": "Domanda",
-            "en": "Application"
+            "de": "Auflage",
+            "fr": "Mise à l’enquête",
+            "it": "Pubblicazione",
+            "en": "Public display"
           },
           "description": {
-            "de": "In diesem Geschäftsfall werden Informationen zu «Gesuch» veröffentlicht.",
-            "fr": "Dans ce cas, des informations sur « Demande » sont publiées.",
-            "it": "In questo caso vengono pubblicate informazioni su «Richiesta».",
-            "en": "In this case, information about “Application” is published."
+            "de": "In diesem Geschäftsfall werden Informationen zu «Auflage» veröffentlicht.",
+            "fr": "Dans ce cas, des informations sur « Mise à l'enquête » sont publiées.",
+            "it": "In questo caso vengono pubblicate informazioni su «Condizioni».",
+            "en": "In this case, information about “Public display” is published."
           },
           "hasLegalBlock": true,
           "legalNoticeDefault": {
@@ -5697,18 +5835,18 @@
           ]
         },
         {
-          "key": "inspection",
+          "key": "application",
           "label": {
-            "de": "Auflage",
-            "fr": "Mise à l’enquête",
-            "it": "Pubblicazione",
-            "en": "Public display"
+            "de": "Gesuch",
+            "fr": "Demande",
+            "it": "Domanda",
+            "en": "Application"
           },
           "description": {
-            "de": "In diesem Geschäftsfall werden Informationen zu «Auflage» veröffentlicht.",
-            "fr": "Dans ce cas, des informations sur « Mise à l'enquête » sont publiées.",
-            "it": "In questo caso vengono pubblicate informazioni su «Condizioni».",
-            "en": "In this case, information about “Public display” is published."
+            "de": "In diesem Geschäftsfall werden Informationen zu «Gesuch» veröffentlicht.",
+            "fr": "Dans ce cas, des informations sur « Demande » sont publiées.",
+            "it": "In questo caso vengono pubblicate informazioni su «Richiesta».",
+            "en": "In this case, information about “Application” is published."
           },
           "hasLegalBlock": true,
           "legalNoticeDefault": {
@@ -6330,6 +6468,57 @@
               },
               "deadlineDefault": {
                 "type": "DAYS"
+              }
+            }
+          ]
+        },
+        {
+          "key": "inspection",
+          "label": {
+            "de": "Auflage",
+            "fr": "Mise à l’enquête",
+            "it": "Pubblicazione",
+            "en": "Public display"
+          },
+          "description": {
+            "de": "Used for the formal, statutory public exposure of plans or documents where objection periods are legally triggered.",
+            "fr": "Used for the formal, statutory public exposure of plans or documents where objection periods are legally triggered.",
+            "it": "Used for the formal, statutory public exposure of plans or documents where objection periods are legally triggered.",
+            "en": "Used for the formal, statutory public exposure of plans or documents where objection periods are legally triggered."
+          },
+          "hasLegalBlock": true,
+          "legalNoticeDefault": {
+            "label": {
+              "de": "Rechtlicher Hinweis",
+              "fr": "Remarque légale",
+              "it": "Indicazione legale",
+              "en": "Legal remark"
+            },
+            "description": {
+              "de": "Beschreibung folgt",
+              "fr": "Beschreibung folgt",
+              "it": "Beschreibung folgt",
+              "en": "Beschreibung folgt"
+            }
+          },
+          "setContactDefault": true,
+          "deadlines": [
+            {
+              "label": {
+                "de": "Einsprachefrist",
+                "fr": "Délai d'opposition",
+                "it": "Termine per la presentazione di opposizioni",
+                "en": "Objection Period"
+              },
+              "description": {
+                "de": "Beschreibung folgt",
+                "fr": "Beschreibung folgt",
+                "it": "Beschreibung folgt",
+                "en": "Beschreibung folgt"
+              },
+              "deadlineDefault": {
+                "type": "DAYS",
+                "value": "30"
               }
             }
           ]
@@ -11969,41 +12158,8 @@
             "it": "In questa categoria vengono pubblicate informazioni relative al «registro navale».",
             "en": "In this business case, information relating to the shipping register is published."
           },
-          "hasLegalBlock": true,
-          "legalNoticeDefault": {
-            "label": {
-              "de": "Rechtlicher Hinweis",
-              "fr": "Remarque légale",
-              "it": "Indicazione legale",
-              "en": "Legal Remedy"
-            },
-            "description": {
-              "de": "Hier kann der rechtliche Hinweis für diesen Geschäftsfall abgefüllt werden.",
-              "fr": "C'est ici que peuvent être renseignées les remarques légales relatives à cette catégorie.",
-              "it": "Qui è possibile inserire le indicazioni legali relative alla categoria in questione.",
-              "en": "The legal remark for this business case can be entered here."
-            }
-          },
-          "setContactDefault": true,
-          "deadlines": [
-            {
-              "label": {
-                "de": "Frist",
-                "fr": "Délai",
-                "it": "Termine",
-                "en": "Deadline"
-              },
-              "description": {
-                "de": "Das ist ein Textfeld um die Frist zu beschreiben.",
-                "fr": "Il s'agit d'un champ de texte permettant de décrire le délai.",
-                "it": "Questo è un campo di testo in cui inserire la descrizione del termine.",
-                "en": "This is a text field for describing the deadline."
-              },
-              "deadlineDefault": {
-                "type": "DAYS"
-              }
-            }
-          ]
+          "hasLegalBlock": false,
+          "setContactDefault": false
         },
         {
           "key": "aircraftRegister",
@@ -12634,6 +12790,93 @@
       ],
       "elements": [
         {
+          "key": "businessCaseType",
+          "label": {
+            "de": "Art der Bekanntmachung",
+            "fr": "Type de publication",
+            "it": "Tipo di pubblicazione",
+            "en": "Type of Announcement"
+          },
+          "mandatory": true,
+          "multiple": false,
+          "isPartOfTitle": true,
+          "hiddenOnView": false,
+          "hideLabel": false,
+          "description": {
+            "de": "Gibt an, auf welches Berufsregister oder welche berufliche Berechtigung sich die Bekanntmachung bezieht.",
+            "fr": "Indique le registre professionnel ou l'autorisation professionnelle auquel l'annonce se rapporte.",
+            "it": "Indica l'albo professionale o l'abilitazione professionale a cui si riferisce l'annuncio.",
+            "en": "Specifies the professional register or professional entitlement to which the announcement relates."
+          },
+          "valueTypeConfig": {
+            "values": [
+              {
+                "key": "lawyer",
+                "label": {
+                  "de": "Anwaltsregister",
+                  "fr": "Registre des avocats",
+                  "it": "Registro degli avvocati",
+                  "en": "Lawyers' register"
+                }
+              },
+              {
+                "key": "notary",
+                "label": {
+                  "de": "Notariatsregister",
+                  "fr": "Registre des notaires",
+                  "it": "Registro dei notai",
+                  "en": "Notaries' register"
+                }
+              },
+              {
+                "key": "authenticationOfficer",
+                "label": {
+                  "de": "Urkundspersonenregister",
+                  "fr": "Registre des officiers publics",
+                  "it": "Registro dei pubblici ufficiali",
+                  "en": "Register of authentication officers"
+                }
+              },
+              {
+                "key": "euEftaLawyer",
+                "label": {
+                  "de": "EU-/EFTA-Anwaltsregister",
+                  "fr": "Registre des avocats UE/AELE",
+                  "it": "Registro degli avvocati UE/AELS",
+                  "en": "EU/EFTA lawyers' register"
+                }
+              },
+              {
+                "key": "certificateOfCompetence",
+                "label": {
+                  "de": "Fähigkeitsausweis",
+                  "fr": "Certificat de capacité",
+                  "it": "Certificato di capacità",
+                  "en": "Certificate of competence"
+                }
+              },
+              {
+                "key": "lawyerPatent",
+                "label": {
+                  "de": "Anwaltspatent",
+                  "fr": "Brevet d'avocat",
+                  "it": "Patente di avvocato",
+                  "en": "Lawyer's licence"
+                }
+              },
+              {
+                "key": "venia",
+                "label": {
+                  "de": "Venia",
+                  "fr": "Venia",
+                  "it": "Venia",
+                  "en": "Venia"
+                }
+              }
+            ]
+          }
+        },
+        {
           "key": "primaryEntityNaturalPerson",
           "label": {
             "de": "Betroffene Person",
@@ -12711,93 +12954,6 @@
             "fr": "La description en français de cet élément suit.",
             "it": "Di seguito è riportata la descrizione specifica in italiano di questo elemento.",
             "en": "The individual description of this element in English follows."
-          }
-        },
-        {
-          "key": "businessCaseType",
-          "label": {
-            "de": "Art des Registers",
-            "fr": "Type de registre",
-            "it": "Tipo di registro",
-            "en": "Type of register"
-          },
-          "mandatory": false,
-          "multiple": false,
-          "isPartOfTitle": false,
-          "hiddenOnView": false,
-          "hideLabel": false,
-          "description": {
-            "de": "Gibt an, auf welches Berufsregister oder welche berufliche Berechtigung sich die Bekanntmachung bezieht.",
-            "fr": "Indique le registre professionnel ou l'autorisation professionnelle auquel l'annonce se rapporte.",
-            "it": "Indica l'albo professionale o l'abilitazione professionale a cui si riferisce l'annuncio.",
-            "en": "Specifies the professional register or professional entitlement to which the announcement relates."
-          },
-          "valueTypeConfig": {
-            "values": [
-              {
-                "key": "lawyer",
-                "label": {
-                  "de": "Anwaltsregister",
-                  "fr": "Registre des avocats",
-                  "it": "Registro degli avvocati",
-                  "en": "Lawyers' register"
-                }
-              },
-              {
-                "key": "notary",
-                "label": {
-                  "de": "Notariatsregister",
-                  "fr": "Registre des notaires",
-                  "it": "Registro dei notai",
-                  "en": "Notaries' register"
-                }
-              },
-              {
-                "key": "authenticationOfficer",
-                "label": {
-                  "de": "Urkundspersonenregister",
-                  "fr": "Registre des officiers publics",
-                  "it": "Registro dei pubblici ufficiali",
-                  "en": "Register of authentication officers"
-                }
-              },
-              {
-                "key": "euEftaLawyer",
-                "label": {
-                  "de": "EU-/EFTA-Anwaltsregister",
-                  "fr": "Registre des avocats UE/AELE",
-                  "it": "Registro degli avvocati UE/AELS",
-                  "en": "EU/EFTA lawyers' register"
-                }
-              },
-              {
-                "key": "certificateOfCompetence",
-                "label": {
-                  "de": "Fähigkeitsausweis",
-                  "fr": "Certificat de capacité",
-                  "it": "Certificato di capacità",
-                  "en": "Certificate of competence"
-                }
-              },
-              {
-                "key": "lawyerPatent",
-                "label": {
-                  "de": "Anwaltspatent",
-                  "fr": "Brevet d'avocat",
-                  "it": "Patente di avvocato",
-                  "en": "Lawyer's licence"
-                }
-              },
-              {
-                "key": "venia",
-                "label": {
-                  "de": "Venia",
-                  "fr": "Venia",
-                  "it": "Venia",
-                  "en": "Venia"
-                }
-              }
-            ]
           }
         },
         {
@@ -27862,13 +28018,33 @@
           "mandatory": true,
           "multiple": false,
           "isPartOfTitle": false,
-          "hiddenOnView": true,
-          "hideLabel": true,
+          "hiddenOnView": false,
+          "hideLabel": false,
           "description": {
             "de": "Meldungsnummer aus Vorsystem",
             "fr": "Numéro d'annonce provenant du système source",
             "it": "Numero all'annuncio dal sistema precedente",
             "en": "Announcement number from the source system"
+          }
+        },
+        {
+          "key": "sequenceNumber",
+          "label": {
+            "de": "Ordnungsnummer",
+            "fr": "Numéro d'ordre",
+            "it": "Numero d'ordine",
+            "en": "Order number"
+          },
+          "mandatory": false,
+          "multiple": false,
+          "isPartOfTitle": false,
+          "hiddenOnView": false,
+          "hideLabel": false,
+          "description": {
+            "de": "A number used to categorise or organise announcements within a particular announcement type, which can be used to sort them in the gazette.",
+            "fr": "A number used to categorise or organise announcements within a particular announcement type, which can be used to sort them in the gazette.",
+            "it": "A number used to categorise or organise announcements within a particular announcement type, which can be used to sort them in the gazette.",
+            "en": "A number used to categorise or organise announcements within a particular announcement type, which can be used to sort them in the gazette."
           }
         },
         {
@@ -27892,26 +28068,6 @@
           },
           "valueTypeConfig": {
             "maxLen": 50000
-          }
-        },
-        {
-          "key": "sequenceNumber",
-          "label": {
-            "de": "Ordnungsnummer",
-            "fr": "Numéro d'ordre",
-            "it": "Numero d'ordine",
-            "en": "Order number"
-          },
-          "mandatory": false,
-          "multiple": false,
-          "isPartOfTitle": false,
-          "hiddenOnView": true,
-          "hideLabel": false,
-          "description": {
-            "de": "A number used to categorise or organise announcements within a particular announcement type, which can be used to sort them in the gazette.",
-            "fr": "A number used to categorise or organise announcements within a particular announcement type, which can be used to sort them in the gazette.",
-            "it": "A number used to categorise or organise announcements within a particular announcement type, which can be used to sort them in the gazette.",
-            "en": "A number used to categorise or organise announcements within a particular announcement type, which can be used to sort them in the gazette."
           }
         }
       ],
