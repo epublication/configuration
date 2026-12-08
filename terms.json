@@ -237,7 +237,7 @@
     },
     {
       "key": "hiddenKeywords",
-      "valueType": "stringMultiLang",
+      "valueType": "textarea",
       "description": "A text field for entering keywords and text up to 50,000 characters in length, which are not displayed in the announcement but are taken into account for full-text searches."
     }
   ]
