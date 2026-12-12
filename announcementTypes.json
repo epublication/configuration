@@ -184,7 +184,6 @@
           "defaultValue": "archivingFalse"
         }
       ],
-      "mandatoryTopics": [],
       "allowedTopics": [
         "employment",
         "social",
@@ -216,7 +215,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "mandatoryTopics": []
     },
     {
       "announcementTypeId": "102",
@@ -474,7 +474,6 @@
           "defaultValue": "archivingFalse"
         }
       ],
-      "mandatoryTopics": [],
       "allowedTopics": [
         "government",
         "social",
@@ -509,7 +508,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "mandatoryTopics": []
     },
     {
       "announcementTypeId": "200",
@@ -1516,7 +1516,6 @@
       "mandatoryTopics": [
         "government"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 365,
         "min": 30,
@@ -1543,7 +1542,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "202",
@@ -2205,7 +2205,6 @@
       "mandatoryTopics": [
         "government"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 365,
         "min": 30,
@@ -2232,7 +2231,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "203",
@@ -3339,7 +3339,6 @@
       "mandatoryTopics": [
         "government"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 365,
         "min": 30,
@@ -3366,7 +3365,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "205",
@@ -3990,7 +3990,6 @@
       "mandatoryTopics": [
         "government"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 365,
         "min": 30,
@@ -4017,7 +4016,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "206",
@@ -4249,6 +4249,26 @@
         }
       ],
       "elements": [
+        {
+          "key": "area",
+          "label": {
+            "de": "Zone",
+            "fr": "Zone",
+            "it": "Zona",
+            "en": "Zone"
+          },
+          "mandatory": false,
+          "multiple": false,
+          "isPartOfTitle": true,
+          "hiddenOnView": true,
+          "hideLabel": false,
+          "description": {
+            "de": "Describes a spatial area, for example a zone in spatial planning",
+            "fr": "Describes a spatial area, for example a zone in spatial planning",
+            "it": "Describes a spatial area, for example a zone in spatial planning",
+            "en": "Describes a spatial area, for example a zone in spatial planning"
+          }
+        },
         {
           "key": "primaryEntityItem",
           "label": {
@@ -4874,7 +4894,6 @@
       "mandatoryTopics": [
         "infrastructure"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -4901,7 +4920,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "208",
@@ -6697,7 +6717,6 @@
       "mandatoryTopics": [
         "environment"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -6724,7 +6743,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "211",
@@ -7400,7 +7420,6 @@
       "mandatoryTopics": [
         "infrastructure"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -7427,7 +7446,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "212",
@@ -8236,7 +8256,6 @@
       "mandatoryTopics": [
         "property"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -8263,7 +8282,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "214",
@@ -9297,7 +9317,6 @@
       "mandatoryTopics": [
         "employment"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -9324,7 +9343,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "217",
@@ -9813,7 +9833,6 @@
       "mandatoryTopics": [
         "employment"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -9840,7 +9859,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "218",
@@ -11209,7 +11229,6 @@
           "defaultValue": "archivingFalse"
         }
       ],
-      "mandatoryTopics": [],
       "allowedTopics": [
         "finance",
         "property",
@@ -11241,7 +11260,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "mandatoryTopics": []
     },
     {
       "announcementTypeId": "221",
@@ -11521,7 +11541,6 @@
       "mandatoryTopics": [
         "infrastructure"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -11548,7 +11567,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "222",
@@ -12086,7 +12106,6 @@
       "mandatoryTopics": [
         "estate"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -12113,7 +12132,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "municipal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "224",
@@ -12440,7 +12460,7 @@
         {
           "key": "application",
           "label": {
-            "de": "Neueintragung ",
+            "de": "Neueintragung",
             "fr": "Nouvelle inscription",
             "it": "Nuova registrazione",
             "en": "New registration"
@@ -12800,7 +12820,7 @@
           "mandatory": true,
           "multiple": false,
           "isPartOfTitle": true,
-          "hiddenOnView": false,
+          "hiddenOnView": true,
           "hideLabel": false,
           "description": {
             "de": "Gibt an, auf welches Berufsregister oder welche berufliche Berechtigung sich die Bekanntmachung bezieht.",
@@ -13727,7 +13747,6 @@
       "mandatoryTopics": [
         "citizenship"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -13754,7 +13773,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "304",
@@ -14041,7 +14061,6 @@
       "mandatoryTopics": [
         "citizenship"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -14068,7 +14087,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "municipal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "305",
@@ -14354,7 +14374,6 @@
       "mandatoryTopics": [
         "citizenship"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -14381,7 +14400,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "municipal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "306",
@@ -14548,7 +14568,6 @@
       "mandatoryTopics": [
         "citizenship"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -14575,7 +14594,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "municipal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "307",
@@ -15031,7 +15051,6 @@
       "mandatoryTopics": [
         "finance"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -15058,7 +15077,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "308",
@@ -15415,7 +15435,6 @@
       "mandatoryTopics": [
         "justice"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -15442,7 +15461,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "309",
@@ -15798,7 +15818,6 @@
       "mandatoryTopics": [
         "justice"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -15825,7 +15844,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "310",
@@ -16293,7 +16313,6 @@
       "mandatoryTopics": [
         "estate"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -16320,7 +16339,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "municipal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "312",
@@ -16838,7 +16858,6 @@
       "mandatoryTopics": [
         "estate"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -16865,7 +16884,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "313",
@@ -17676,7 +17696,6 @@
       "mandatoryTopics": [
         "corporate"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -17703,7 +17722,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "402",
@@ -18324,7 +18344,6 @@
       "mandatoryTopics": [
         "corporate"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 2000,
         "min": 2000,
@@ -18348,7 +18367,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "403",
@@ -18854,7 +18874,6 @@
       "mandatoryTopics": [
         "employment"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 91,
         "min": 31,
@@ -18878,7 +18897,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "404",
@@ -19044,7 +19064,6 @@
       "mandatoryTopics": [
         "infrastructure"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -19068,7 +19087,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "405",
@@ -19437,7 +19457,6 @@
       "mandatoryTopics": [
         "market"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 365,
         "min": 365,
@@ -19461,7 +19480,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": false
+      "setDefaultAffectedRegion": false,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "406",
@@ -19698,7 +19718,6 @@
       "mandatoryTopics": [
         "corporate"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 92,
         "min": 10,
@@ -19725,7 +19744,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "407",
@@ -20016,7 +20036,6 @@
       "mandatoryTopics": [
         "corporate"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 92,
         "min": 10,
@@ -20043,7 +20062,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "408",
@@ -20516,7 +20536,6 @@
       "mandatoryTopics": [
         "corporate"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 92,
         "min": 31,
@@ -20543,7 +20562,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "410",
@@ -21272,7 +21292,6 @@
       "mandatoryTopics": [
         "employment"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 92,
         "min": 31,
@@ -21299,7 +21318,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "502",
@@ -21615,7 +21635,6 @@
       "mandatoryTopics": [
         "finance"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -21639,7 +21658,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "504",
@@ -21855,7 +21875,6 @@
       "mandatoryTopics": [
         "justice"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -21882,7 +21901,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "505",
@@ -23343,7 +23363,6 @@
       "mandatoryTopics": [
         "insolvency"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 92,
         "min": 31,
@@ -23367,7 +23386,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "509",
@@ -23696,7 +23716,6 @@
       "mandatoryTopics": [
         "insolvency"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 92,
         "min": 31,
@@ -23720,7 +23739,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "510",
@@ -24443,7 +24463,6 @@
       "mandatoryTopics": [
         "insolvency"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 92,
         "min": 31,
@@ -24467,7 +24486,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "511",
@@ -24660,7 +24680,6 @@
       "mandatoryTopics": [
         "insolvency"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 92,
         "min": 31,
@@ -24684,7 +24703,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "512",
@@ -25196,7 +25216,6 @@
       "mandatoryTopics": [
         "insolvency"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 92,
         "min": 31,
@@ -25220,7 +25239,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "513",
@@ -25737,7 +25757,6 @@
       "mandatoryTopics": [
         "insolvency"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 92,
         "min": 31,
@@ -25764,7 +25783,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "601",
@@ -26363,7 +26383,6 @@
       "mandatoryTopics": [
         "employment"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -26390,7 +26409,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "602",
@@ -27501,7 +27521,6 @@
       "mandatoryTopics": [
         "insolvency"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 92,
         "min": 31,
@@ -27528,7 +27547,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "cantonal",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "604",
@@ -27914,7 +27934,6 @@
       "mandatoryTopics": [
         "justice"
       ],
-      "allowedTopics": [],
       "publicityPeriod": {
         "defaultValue": 31,
         "min": 10,
@@ -27941,7 +27960,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "allowedTopics": []
     },
     {
       "announcementTypeId": "999",
@@ -28071,7 +28091,6 @@
           }
         }
       ],
-      "mandatoryTopics": [],
       "allowedTopics": [
         "government",
         "citizenship",
@@ -28113,7 +28132,8 @@
       "allowGeneratePDF": true,
       "allowAccessViaInterface": true,
       "affectedRegionType": "byContent",
-      "setDefaultAffectedRegion": true
+      "setDefaultAffectedRegion": true,
+      "mandatoryTopics": []
     }
   ]
 }
