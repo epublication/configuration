@@ -1,4 +1,4 @@
-name: Create ZIP on Commit
+name: Create Release ZIP
 
 on:
   workflow_dispatch:
@@ -7,20 +7,20 @@ on:
       - main
 
 jobs:
-  build-zip:
+  build-release:
     runs-on: ubuntu-latest
 
     steps:
       - name: Code auschecken
         uses: actions/checkout@v4
 
-      - name: Dateien als ZIP-Artefakt hochladen
-        uses: actions/upload-artifact@v4
+      - name: ZIP-Archiv erstellen
+        run: zip -r epub-config.zip . -x "*.git*" "*.md" ".github/*"
+
+      - name: Als GitHub Release veröffentlichen
+        uses: softprops/action-gh-release@v2
         with:
-          name: epub-config
-          path: |
-            .
-            !.git/**
-            !*.md
-            !**/*.md
-          include-hidden-files: true
+          tag_name: latest
+          name: Aktuelle Version
+          files: epub-config.zip
+          prerelease: false
