@@ -17,10 +17,14 @@ jobs:
       - name: ZIP-Archiv erstellen
         run: zip -r epub-config.zip . -x "*.git*" "*.md" ".github/*"
 
+      - name: Bestehenden Tag aktualisieren
+        run: |
+          git tag -f latest
+          git push -f origin latest
+
       - name: Als GitHub Release veröffentlichen
         uses: softprops/action-gh-release@v2
         with:
           tag_name: latest
           name: Aktuelle Version
           files: epub-config.zip
-          prerelease: false
