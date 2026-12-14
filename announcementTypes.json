@@ -18129,7 +18129,7 @@
           "multiple": false,
           "isPartOfTitle": false,
           "hiddenOnView": false,
-          "hideLabel": false,
+          "hideLabel": true,
           "description": {
             "de": "Die individuelle deutsche Beschreibung dieses Elements folgt.",
             "fr": "La description en français de cet élément suit.",
