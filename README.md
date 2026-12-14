@@ -1,5 +1,8 @@
 # ePublication configuration
 
+📦 Aktuelle Version herunterladen als [ZIP](https://github.com/epublication/configuration/releases/download/latest/epub-config.zip)
+
+
 This repository contains the master announcement types of ePublication and the catalogs of business cases, elements, selection values (enums), topics and organisation types that they are built from.
 
 The master announcement types are defined by the provider. Editors adopt them for their gazettes and adapt them where needed.
