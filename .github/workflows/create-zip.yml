@@ -15,7 +15,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: ZIP-Archiv erstellen
-        run: zip -r projekt-dateien.zip . -x "*.git*" "*.md"
+        run: zip -r configuration.zip . -x "*.git*" "*.md"
 
       - name: ZIP als Artefakt hochladen
         uses: actions/upload-artifact@v4
