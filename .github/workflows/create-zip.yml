@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches:
-      - main # Ändere dies zu 'master', falls dein Hauptbranch so heißt
+      - main
 
 jobs:
   build-zip:
@@ -14,11 +14,13 @@ jobs:
       - name: Code auschecken
         uses: actions/checkout@v4
 
-      - name: ZIP-Archiv erstellen
-        run: zip -r configuration.zip . -x "*.git*" "*.md"
-
-      - name: ZIP als Artefakt hochladen
+      - name: Dateien als ZIP-Artefakt hochladen
         uses: actions/upload-artifact@v4
         with:
-          name: configuration
-          path: configuration.zip
+          name: epub-config
+          path: |
+            .
+            !.git/**
+            !*.md
+            !**/*.md
+          include-hidden-files: true
