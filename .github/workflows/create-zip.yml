@@ -1,6 +1,7 @@
 name: Create ZIP on Commit
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main # Ändere dies zu 'master', falls dein Hauptbranch so heißt
