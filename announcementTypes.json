@@ -17779,7 +17779,7 @@
               "en": "The legal remark for this business case can be entered here."
             }
           },
-          "setContactDefault": true,
+          "setContactDefault": false,
           "deadlines": [
             {
               "label": {
@@ -17829,7 +17829,7 @@
               "en": "The legal remark for this business case can be entered here."
             }
           },
-          "setContactDefault": true,
+          "setContactDefault": false,
           "deadlines": [
             {
               "label": {
@@ -17879,7 +17879,7 @@
               "en": "The legal remark for this business case can be entered here."
             }
           },
-          "setContactDefault": true,
+          "setContactDefault": false,
           "deadlines": [
             {
               "label": {
