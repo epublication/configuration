@@ -18120,10 +18120,10 @@
         {
           "key": "name",
           "label": {
-            "de": "Bisheriger Name des Unternehmens",
-            "fr": "Nouveau nom de l'entreprise",
-            "it": "Nuova denominazione sociale",
-            "en": "New name of the company"
+             "de": "Bisheriger Name des Unternehmens",
+        "fr": "Nom précédent de l'entreprise",
+        "it": "Nome precedente dell'azienda",
+        "en": "Former name of the registered office"
           },
           "mandatory": false,
           "multiple": false,
@@ -18141,9 +18141,9 @@
           "key": "seat",
           "label": {
             "de": "Bisheriger Sitz des Unternehmens",
-            "fr": "Nouveau siège de l'entreprise",
-            "it": "Nuova sede sociale",
-            "en": "New registered office of the company"
+        "fr": "Siège précédent de l'entreprise",
+        "it": "Sede precedente dell'azienda",
+        "en": "Former seat of the registered office"
           },
           "mandatory": false,
           "multiple": false,
@@ -18161,9 +18161,9 @@
           "key": "address",
           "label": {
             "de": "Bisherige Adresse des Unternehmens",
-            "fr": "Nouvelle adresse de l'entreprise",
-            "it": "Nuovo indirizzo sociale",
-            "en": "New address of the company"
+        "fr": "Adresse précédente de l'entreprise",
+        "it": "Indirizzo precedente dell'azienda",
+        "en": "Former address of the registered office"
           },
           "mandatory": false,
           "multiple": false,
